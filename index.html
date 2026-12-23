@@ -462,7 +462,19 @@
       .about-grid { gap: 20px; }
       .note { padding: 22px; }
     }
-  </style>
+  
+    .project-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+    .project-card { display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:32px; min-width:0; }
+    .project-card h3 { margin:12px 0; font-family:"Yu Mincho","Hiragino Mincho ProN",serif; font-size:clamp(24px,3vw,34px); line-height:1.35; }
+    .project-card p { color:var(--muted); margin:0 0 24px; }
+    .project-card .btn { align-self:flex-start; margin-top:auto; }
+    .project-card.times { background:#102235; color:#fff; border-color:#102235; }
+    .project-card.times .section-label,.project-card.times p { color:#dbe4dc; }
+    .project-card.times .btn { background:#fff; color:#102235; border-color:#fff; }
+    #projects { scroll-margin-top:72px; }
+    @media(max-width:820px) {.project-grid{grid-template-columns:1fr}.project-card{padding:26px}}
+    @media(max-width:520px) {.project-card .btn{width:100%}}
+</style>
 </head>
 <body>
 
@@ -471,6 +483,7 @@
     <a class="brand" href="#top">Kenshiro Satoh</a>
     <nav class="navlinks" aria-label="Primary">
       <a href="#about">About</a>
+      <a href="#projects">Projects</a>
       <a href="#books">Books</a>
       <a href="#writing">Writing</a>
       <a href="#contact">Contact</a>
@@ -511,6 +524,26 @@
           <p>実務と同時に、「人事 × AI」をテーマとした研究・実装にも取り組み、書籍、ニュースレター、SNSを通じて、人事に関する知見を発信しています。</p>
           <p style="margin-bottom:0;">理論だけでも、経験談だけでもなく、現場で使える形にすることを大切にしています。</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="section-label">Projects</div><h2>研究・サービス開発</h2></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="section-label">Career / Web Service</div>
+          <h3>宇宙職業診断</h3>
+          <p>これまでの経験や興味をもとに、宇宙産業でのキャリアの可能性を探る個人開発の無料Webサービスです。</p>
+          <a class="btn primary" href="https://space.kenshirosatoh.jp/" target="_blank" rel="noopener noreferrer">宇宙職業診断を試す ↗</a>
+        </article>
+        <article class="project-card times">
+          <div class="section-label">Media / Space Industry</div>
+          <h3>SPACE HR Times</h3>
+          <p>国内外の宇宙産業のニュースを、技術・事業・人材の視点から読み解く個人メディア。公開情報をもとに、原則として平日更新しています。</p>
+          <a class="btn" href="times/">最新号・過去号を読む →</a>
+        </article>
       </div>
     </div>
   </section>
