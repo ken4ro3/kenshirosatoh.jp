@@ -3,13 +3,28 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>佐藤 剣士郎 | Kenshiro Satoh</title>
-  <meta name="description" content="佐藤剣士郎の公式プロフィールサイト。人事、採用、組織づくり、AI×HRに関する発信、書籍、講演・登壇情報をまとめています。">
-  <meta property="og:title" content="佐藤 剣士郎 | Kenshiro Satoh">
-  <meta property="og:description" content="人事として、組織とテクノロジーの間に立つ。">
+  <title>佐藤 剣士郎 | HRX Engineer – Kenshiro Satoh</title>
+  <meta name="description" content="HRX Engineer・佐藤剣士郎の公式サイト。人事領域で10年、採用・労務・組織の現場でAIと自動化を設計・実装。個人開発、著書、発信、講演・登壇・取材のご相談。">
+  <meta property="og:title" content="佐藤 剣士郎 | HRX Engineer – Kenshiro Satoh">
+  <meta property="og:description" content="人を愛し、仕組みをつくる。人事領域で10年、AIと自動化を自ら設計・実装するHRX Engineer、佐藤剣士郎の公式サイト。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kenshirosatoh.jp/">
   <meta name="theme-color" content="#40533d">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "佐藤 剣士郎",
+      "alternateName": "Kenshiro Satoh",
+      "jobTitle": "HRX Engineer",
+      "url": "https://kenshirosatoh.jp/",
+      "sameAs": [
+        "https://www.linkedin.com/in/ken4ro3",
+        "https://x.com/ken4ro3",
+        "https://note.com/ken4ro3"
+      ]
+    }
+  </script>
   <style>
     :root {
       --ink: #1d241e;
@@ -474,6 +489,111 @@
     #projects { scroll-margin-top:72px; }
     @media(max-width:820px) {.project-grid{grid-template-columns:1fr}.project-card{padding:26px}}
     @media(max-width:520px) {.project-card .btn{width:100%}}
+
+    /* Profile introduction */
+    .hero-catch {
+      margin: 0 0 20px;
+      color: var(--moss);
+      font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+      font-size: clamp(21px, 2.5vw, 30px);
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .hero-role {
+      margin: 22px 0 10px;
+      color: var(--moss);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(27px, 3.2vw, 38px);
+      font-weight: 600;
+      line-height: 1.22;
+      letter-spacing: .035em;
+    }
+    .hero-intro {
+      max-width: 34em;
+      margin: 0;
+      font-size: clamp(15px, 1.65vw, 18px);
+      line-height: 1.85;
+    }
+    .hero .hero-actions { margin-top: 26px; }
+    .hero .hero-actions .btn { white-space: nowrap; }
+    .hero-social {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .hero-social a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 8px;
+      color: var(--moss);
+      border-radius: 8px;
+      transition: background .2s ease;
+    }
+    .hero-social a:hover { background: var(--sage); }
+    .hero-social a:focus-visible, .hero .hero-actions a:focus-visible {
+      outline: 2px solid var(--moss);
+      outline-offset: 3px;
+    }
+    .hero-social svg { display: block; width: 21px; height: 21px; }
+    .hero-note-mark { font-size: 17px; font-weight: 900; letter-spacing: -.04em; line-height: 1; }
+    .hrx-definition .section-head { margin-bottom: 30px; }
+    .hrx-definition-copy { margin-left: 262px; max-width: 740px; font-size: 17px; line-height: 1.9; }
+    .hrx-definition-copy p { margin: 0 0 14px; }
+    .hrx-definition-copy p:last-child { margin-bottom: 0; }
+    .about-achievements {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin: 0 0 42px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--cream);
+      overflow: hidden;
+    }
+    .achievement {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+      gap: 8px;
+      padding: 22px 28px;
+    }
+    .achievement:nth-child(even) { border-left: 1px solid var(--line); }
+    .achievement:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .achievement dt {
+      color: var(--moss);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .08em;
+    }
+    .achievement dd { margin: 0; font-size: 17px; font-weight: 600; line-height: 1.65; }
+    .achievement-number { font-family: Georgia, "Times New Roman", serif; font-size: 38px; line-height: 1; color: var(--moss); margin-right: 5px; }
+    #contact { scroll-margin-top: 72px; }
+    @media (max-width: 820px) {
+      .hero { padding-top: 42px; }
+      .hrx-definition-copy { margin-left: 0; }
+    }
+    @media (max-width: 520px) {
+      .hero { padding: 28px 0 60px; }
+      .hero-grid { gap: 30px; }
+      .hero-catch { margin-bottom: 12px; font-size: clamp(18px, 5.25vw, 24px); }
+      .hero h1 { font-size: clamp(37px, 10.5vw, 50px); }
+      .hero .roman { margin-top: 6px; font-size: 17px; }
+      .hero-role { margin: 15px 0 8px; font-size: 29px; }
+      .hero-intro { font-size: 15px; line-height: 1.75; }
+      .hero .hero-actions { margin-top: 18px; gap: 8px; }
+      .hero .hero-actions .btn { min-height: 48px; }
+      .hero-social { margin-top: 8px; }
+      .about-achievements { grid-template-columns: 1fr; margin-bottom: 32px; }
+      .achievement { padding: 17px 22px; }
+      .achievement:nth-child(even) { border-left: 0; }
+      .achievement + .achievement { border-top: 1px solid var(--line); }
+      .achievement dd { font-size: 16px; }
+      #contact { scroll-margin-top: 62px; }
+    }
 </style>
 </head>
 <body>
@@ -495,17 +615,35 @@
   <section class="hero" style="border-top:0;">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">HR / Organization / Technology</p>
+        <p class="hero-catch">人を愛し、仕組みをつくる。</p>
         <h1>佐藤 剣士郎</h1>
         <div class="roman">Kenshiro Satoh</div>
-        <p class="lead">人事として、組織とテクノロジーの間に立つ。</p>
+        <p class="hero-role">HRX Engineer</p>
+        <p class="hero-intro">人事領域で10年。採用・労務・組織の現場に立ちながら、AIと自動化を自ら設計し、実装する人事です。</p>
         <div class="hero-actions">
-          <a class="btn primary" href="https://www.linkedin.com/in/ken4ro3" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://x.com/ken4ro3" target="_blank" rel="noopener">X</a>
-          <a class="btn" href="https://note.com/ken4ro3" target="_blank" rel="noopener">note</a>
+          <a class="btn primary" href="#projects">作ったものを見る</a>
+          <a class="btn" href="#contact">登壇・取材を相談する</a>
+        </div>
+        <div class="hero-social">
+          <a href="https://www.linkedin.com/in/ken4ro3" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4v11H3v-11Zm6.5 0h3.83V11h.05c.53-1.01 1.84-2.08 3.79-2.08 4.05 0 4.8 2.67 4.8 6.14v5.44h-4v-4.82c0-1.15-.02-2.63-1.6-2.63-1.61 0-1.86 1.26-1.86 2.55v4.9h-4v-11Z"/></svg></a>
+          <a href="https://x.com/ken4ro3" target="_blank" rel="noopener" aria-label="X"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.89-6.39L6.48 22H3.36l7.26-8.3L2.97 2h6.4l4.42 5.84L18.9 2Zm-1.1 17.84h1.72L8.43 4.05H6.58L17.8 19.84Z"/></svg></a>
+          <a href="https://note.com/ken4ro3" target="_blank" rel="noopener" aria-label="note"><span class="hero-note-mark" aria-hidden="true">note</span></a>
         </div>
       </div>
       <div class="portrait-card"><img src="profile.jpg" alt="佐藤剣士郎 プロフィール写真"></div>
+    </div>
+  </section>
+
+  <section id="hrx" class="hrx-definition">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-label">Concept</div>
+        <h2>HRX Engineerとは</h2>
+      </div>
+      <div class="hrx-definition-copy">
+        <p>HRX Engineerとは、エンジニアリングの思考を身につけ、AIや自動化の仕組みを自ら設計・実装する人事のこと。</p>
+        <p>コードを書けるかどうかは問いません。<br>佐藤剣士郎が提唱している、新しい人事のあり方です。</p>
+      </div>
     </div>
   </section>
 
@@ -515,6 +653,24 @@
         <div class="section-label">About</div>
         <h2>人事の実務と、これからの人事を考える。</h2>
       </div>
+      <dl class="about-achievements" aria-label="実績の概要">
+        <div class="achievement">
+          <dt>人事領域</dt>
+          <dd><span class="achievement-number">10</span>年</dd>
+        </div>
+        <div class="achievement">
+          <dt>経験領域</dt>
+          <dd>人事コンサルティング、HR Tech、エネルギー、暗号資産、宇宙開発</dd>
+        </div>
+        <div class="achievement">
+          <dt>著書</dt>
+          <dd>『今日、本当の人事になる物語』</dd>
+        </div>
+        <div class="achievement">
+          <dt>個人開発</dt>
+          <dd>宇宙職業診断、SPACE HR Times</dd>
+        </div>
+      </dl>
       <div class="about-grid">
         <div>
           <p>スタートアップを中心に、人事・採用・組織づくりに携わっています。</p>
