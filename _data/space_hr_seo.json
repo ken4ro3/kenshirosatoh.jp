@@ -1,8 +1,8 @@
 {
-  "version": 1,
+  "version": 2,
   "sources": {
     "times/2026-12-21.html": {
-      "sha": "10c0559fdb41c0f1e073dc5b0096a185b646b388",
+      "sha": "cd5231fe9641e74a60cb78e79f09a01b5e17cf25",
       "entries": [
         {
           "key": "times/2026-12-21.html#story-1",
@@ -91,7 +91,7 @@
       ]
     },
     "times/2026-12-22.html": {
-      "sha": "4e1fe1512a69e5527477abb936502e5389076468",
+      "sha": "1e60155fdeb0ee26a31158e4334b7d8cfefcc7bf",
       "entries": [
         {
           "key": "times/2026-12-22.html#story-1",
@@ -180,7 +180,7 @@
       ]
     },
     "times/2026-12-23.html": {
-      "sha": "aabf9252f2769907c89b581a130786f92b04e4ba",
+      "sha": "c8f7ec28d2ed7e390b45a518f98133193db327e5",
       "entries": [
         {
           "key": "times/2026-12-23.html#story-1",
@@ -290,7 +290,7 @@
       ]
     },
     "times/2026-12-24.html": {
-      "sha": "51d622afa5c9feb8aad22e6507ebe6eed6a48acf",
+      "sha": "67fa5e215e8de88e0eb77734e46e23ef048ea007",
       "entries": [
         {
           "key": "times/2026-12-24.html#story-1",
@@ -421,7 +421,7 @@
       ]
     },
     "times/2026-12-25.html": {
-      "sha": "7cf65829a9c87690d41c170e70a9959d1ced1b49",
+      "sha": "921af9d4750a8607dfb83e3b795b22c7ddc8704c",
       "entries": [
         {
           "key": "times/2026-12-25.html#story-1",
@@ -556,7 +556,7 @@
       ]
     },
     "times/2026-12-28.html": {
-      "sha": "65d5ad24b3185d09a299c13e67edc3457f3302ef",
+      "sha": "7e00fd22b1b2725abdd18a45f9761a157f3c7b73",
       "entries": [
         {
           "key": "times/2026-12-28.html#story-1",
@@ -699,7 +699,7 @@
       ]
     },
     "times/2026-12-29.html": {
-      "sha": "f6476a148d3764ce4386cb51471a9655a0b7e33c",
+      "sha": "b408220b342debb17eeac4fd6645e349d106795c",
       "entries": [
         {
           "key": "times/2026-12-29.html#story-1",
@@ -817,7 +817,7 @@
       ]
     },
     "times/weekly-2026-12-25.html": {
-      "sha": "79bf5e0f1bf30fb7c3639f65b2965571aef25d60",
+      "sha": "134a6f30ef6d9fad4abf4646d722cc6bb86a6ede",
       "entries": [
         {
           "key": "times/weekly-2026-12-25.html#story-1",
@@ -1210,6 +1210,242 @@
     "times/2026-12-29.html#story-4": "2026-12-29-story-4",
     "times/2026-12-29.html#story-5": "2026-12-29-story-5"
   },
+  "storyVersions": {
+    "2026-12-29-story-5": {
+      "fingerprint": "dff489fe49347fb6:602",
+      "published": "2026-12-29",
+      "modified": "2026-12-29"
+    },
+    "2026-12-29-story-4": {
+      "fingerprint": "bcf8c26a1e2340b2:821",
+      "published": "2026-12-29",
+      "modified": "2026-12-29"
+    },
+    "2026-12-29-story-3": {
+      "fingerprint": "ed3c30ca53b04d42:530",
+      "published": "2026-12-29",
+      "modified": "2026-12-29"
+    },
+    "2026-12-29-story-2": {
+      "fingerprint": "d28538ce94ced832:519",
+      "published": "2026-12-29",
+      "modified": "2026-12-29"
+    },
+    "2026-12-29-story-1": {
+      "fingerprint": "065b8bb36f6c82df:713",
+      "published": "2026-12-29",
+      "modified": "2026-12-29"
+    },
+    "2026-12-28-story-6": {
+      "fingerprint": "4777b163c301aa03:579",
+      "published": "2026-12-28",
+      "modified": "2026-12-28"
+    },
+    "2026-12-28-story-5": {
+      "fingerprint": "7407ed53f924e6b3:728",
+      "published": "2026-12-28",
+      "modified": "2026-12-28"
+    },
+    "2026-12-28-story-4": {
+      "fingerprint": "3fd667a244b44fce:511",
+      "published": "2026-12-28",
+      "modified": "2026-12-28"
+    },
+    "2026-12-28-story-3": {
+      "fingerprint": "f885dd0e1e649826:540",
+      "published": "2026-12-28",
+      "modified": "2026-12-28"
+    },
+    "2026-12-28-story-2": {
+      "fingerprint": "059a2c08ad291b5c:594",
+      "published": "2026-12-28",
+      "modified": "2026-12-28"
+    },
+    "2026-12-28-story-1": {
+      "fingerprint": "72c080416d59b0c9:736",
+      "published": "2026-12-28",
+      "modified": "2026-12-28"
+    },
+    "weekly-2026-12-25-story-15": {
+      "fingerprint": "f6cf9a5a14e991e2:613",
+      "published": "2026-12-25",
+      "modified": "2026-12-25"
+    },
+    "weekly-2026-12-25-story-11": {
+      "fingerprint": "adfd4b35113a2981:478",
+      "published": "2026-12-25",
+      "modified": "2026-12-25"
+    },
+    "weekly-2026-12-25-story-10": {
+      "fingerprint": "efdc844973b423c5:454",
+      "published": "2026-12-25",
+      "modified": "2026-12-25"
+    },
+    "weekly-2026-12-25-story-3": {
+      "fingerprint": "51a316ba5558ea52:527",
+      "published": "2026-12-25",
+      "modified": "2026-12-25"
+    },
+    "2026-12-25-story-6": {
+      "fingerprint": "cd2955b580030f91:679",
+      "published": "2026-12-25",
+      "modified": "2026-12-25"
+    },
+    "2026-12-25-story-5": {
+      "fingerprint": "e28767496b8ebb99:545",
+      "published": "2026-12-25",
+      "modified": "2026-12-25"
+    },
+    "2026-12-25-story-4": {
+      "fingerprint": "51cd2678fcdc9934:500",
+      "published": "2026-12-25",
+      "modified": "2026-12-25"
+    },
+    "2026-12-25-story-3": {
+      "fingerprint": "9fb4c248194b3664:515",
+      "published": "2026-12-25",
+      "modified": "2026-12-25"
+    },
+    "2026-12-25-story-2": {
+      "fingerprint": "c4f8fc03ad621687:1009",
+      "published": "2026-12-25",
+      "modified": "2026-12-25"
+    },
+    "2026-12-25-story-1": {
+      "fingerprint": "f2feccf004c026e0:581",
+      "published": "2026-12-25",
+      "modified": "2026-12-25"
+    },
+    "2026-12-24-story-6": {
+      "fingerprint": "b45d3507cd488aeb:978",
+      "published": "2026-12-24",
+      "modified": "2026-12-25"
+    },
+    "2026-12-24-story-5": {
+      "fingerprint": "17d324f76004610f:556",
+      "published": "2026-12-24",
+      "modified": "2026-12-24"
+    },
+    "2026-12-24-story-4": {
+      "fingerprint": "0e176f029ce0465a:1151",
+      "published": "2026-12-24",
+      "modified": "2026-12-25"
+    },
+    "2026-12-24-story-3": {
+      "fingerprint": "1cf1baf5db77a535:485",
+      "published": "2026-12-24",
+      "modified": "2026-12-24"
+    },
+    "2026-12-24-story-2": {
+      "fingerprint": "e8e980f37da2fe3f:514",
+      "published": "2026-12-24",
+      "modified": "2026-12-24"
+    },
+    "2026-12-24-story-1": {
+      "fingerprint": "ccb4b414207575b0:991",
+      "published": "2026-12-24",
+      "modified": "2026-12-25"
+    },
+    "2026-12-23-story-5": {
+      "fingerprint": "b4c0bdb5ea684ca9:568",
+      "published": "2026-12-23",
+      "modified": "2026-12-23"
+    },
+    "2026-12-23-story-4": {
+      "fingerprint": "709126c769edb23b:509",
+      "published": "2026-12-23",
+      "modified": "2026-12-23"
+    },
+    "2026-12-23-story-3": {
+      "fingerprint": "3a4177f02fcdbee4:944",
+      "published": "2026-12-23",
+      "modified": "2026-12-25"
+    },
+    "2026-12-23-story-2": {
+      "fingerprint": "4fbd7bd7a45357cf:458",
+      "published": "2026-12-23",
+      "modified": "2026-12-23"
+    },
+    "2026-12-23-story-1": {
+      "fingerprint": "7b992f6eb94b6962:518",
+      "published": "2026-12-23",
+      "modified": "2026-12-23"
+    },
+    "2026-12-22-story-4": {
+      "fingerprint": "1776e9bd2181aa0d:1048",
+      "published": "2026-12-22",
+      "modified": "2026-12-25"
+    },
+    "2026-12-22-story-3": {
+      "fingerprint": "1947a07eefa78f06:997",
+      "published": "2026-12-22",
+      "modified": "2026-12-25"
+    },
+    "2026-12-22-story-2": {
+      "fingerprint": "88d1c0e91fdf7cb9:494",
+      "published": "2026-12-22",
+      "modified": "2026-12-22"
+    },
+    "2026-12-22-story-1": {
+      "fingerprint": "26fc82e027b42008:954",
+      "published": "2026-12-22",
+      "modified": "2026-12-25"
+    },
+    "2026-12-21-story-4": {
+      "fingerprint": "5563d1ec2689c478:503",
+      "published": "2026-12-21",
+      "modified": "2026-12-21"
+    },
+    "2026-12-21-story-3": {
+      "fingerprint": "4a5b3392a028a9ce:517",
+      "published": "2026-12-21",
+      "modified": "2026-12-21"
+    },
+    "2026-12-21-story-2": {
+      "fingerprint": "04dfa14045875c68:912",
+      "published": "2026-12-21",
+      "modified": "2026-12-25"
+    },
+    "2026-12-21-story-1": {
+      "fingerprint": "a4c5933e5f090d0a:1653",
+      "published": "2026-12-21",
+      "modified": "2026-12-25"
+    }
+  },
+  "issueVersions": {
+    "times/2026-12-21.html": {
+      "fingerprint": "75e2d1f44e265a68:1648",
+      "modified": "2026-12-21"
+    },
+    "times/2026-12-22.html": {
+      "fingerprint": "90305aa131a57231:1654",
+      "modified": "2026-12-22"
+    },
+    "times/2026-12-23.html": {
+      "fingerprint": "3b73b24d8f9a2e09:2016",
+      "modified": "2026-12-23"
+    },
+    "times/2026-12-24.html": {
+      "fingerprint": "5f0da86c270d6788:2535",
+      "modified": "2026-12-24"
+    },
+    "times/2026-12-25.html": {
+      "fingerprint": "e80b7e5378432487:2722",
+      "modified": "2026-12-25"
+    },
+    "times/2026-12-28.html": {
+      "fingerprint": "79ea182df41e2779:2984",
+      "modified": "2026-12-28"
+    },
+    "times/2026-12-29.html": {
+      "fingerprint": "b9294d85e5860035:2678",
+      "modified": "2026-12-29"
+    },
+    "times/weekly-2026-12-25.html": {
+      "fingerprint": "6830bde760700107:9545",
+      "modified": "2026-12-25"
+    }
+  },
   "indexable": [
     "/times/companies/",
     "/times/companies/axelspace/",
@@ -1276,104 +1512,104 @@
     "/times/topics/technology/"
   ],
   "fileHashes": {
-    "times/news/2026-12-29-story-5/index.html": "497a34c46e75e78c:5088",
-    "times/news/2026-12-29-story-4/index.html": "1b491e5d449bb631:5478",
-    "times/news/2026-12-29-story-3/index.html": "1b4a85398ae35681:4958",
-    "times/news/2026-12-29-story-2/index.html": "cae92e638a96378b:5028",
-    "times/news/2026-12-29-story-1/index.html": "497b810000a3e92c:5335",
-    "times/news/2026-12-28-story-6/index.html": "2299fe6a97be14ea:5088",
-    "times/news/2026-12-28-story-5/index.html": "c3d3aff6b6822b5e:5264",
-    "times/news/2026-12-28-story-4/index.html": "c5bdca4a828dcffa:4997",
-    "times/news/2026-12-28-story-3/index.html": "1b0be68a3db4596e:5064",
-    "times/news/2026-12-28-story-2/index.html": "e5666144c35ff65c:5478",
-    "times/news/2026-12-28-story-1/index.html": "18c998f3b2e55fbb:5365",
-    "times/news/weekly-2026-12-25-story-15/index.html": "70f6fedce11a3ae0:5031",
-    "times/news/weekly-2026-12-25-story-11/index.html": "2dd4b39acdf7a56a:4840",
-    "times/news/weekly-2026-12-25-story-10/index.html": "33821b12d8a8cd8a:4816",
-    "times/news/weekly-2026-12-25-story-3/index.html": "e1b333d345b3c707:4918",
-    "times/news/2026-12-25-story-6/index.html": "804bb2db6e87f54f:5307",
-    "times/news/2026-12-25-story-5/index.html": "7a40c32bc37fde8f:5019",
-    "times/news/2026-12-25-story-4/index.html": "bd3d8ed9cb90150d:4912",
-    "times/news/2026-12-25-story-3/index.html": "a3849bbf42039837:4950",
-    "times/news/2026-12-25-story-2/index.html": "44212bd022520884:5390",
-    "times/news/2026-12-25-story-1/index.html": "e619acd104f6c1b1:5178",
-    "times/news/2026-12-24-story-6/index.html": "10e45dc684ef206e:5092",
-    "times/news/2026-12-24-story-5/index.html": "716a3e8ad708f622:5111",
-    "times/news/2026-12-24-story-4/index.html": "eeb2571eabe10a0e:5472",
-    "times/news/2026-12-24-story-3/index.html": "4a714e0838680b78:4900",
-    "times/news/2026-12-24-story-2/index.html": "68d15729a27617a5:5066",
-    "times/news/2026-12-24-story-1/index.html": "73b2fc1afb6d904e:5163",
-    "times/news/2026-12-23-story-5/index.html": "40c1ef0916268925:4967",
-    "times/news/2026-12-23-story-4/index.html": "37ba9f054fcdb5f1:5165",
-    "times/news/2026-12-23-story-3/index.html": "14fc68f65ff4897e:5416",
-    "times/news/2026-12-23-story-2/index.html": "c4d6dc93bad69c17:4936",
-    "times/news/2026-12-23-story-1/index.html": "563d4bbca1906dd8:4952",
-    "times/news/2026-12-22-story-4/index.html": "8302c778be43cbf8:5077",
-    "times/news/2026-12-22-story-3/index.html": "437852d86449b894:5257",
-    "times/news/2026-12-22-story-2/index.html": "24241c4a319665ba:5116",
-    "times/news/2026-12-22-story-1/index.html": "527c37b302878867:5040",
-    "times/news/2026-12-21-story-4/index.html": "f3039d936f578b97:4998",
-    "times/news/2026-12-21-story-3/index.html": "4e90897cc85e52a0:5130",
-    "times/news/2026-12-21-story-2/index.html": "f885731ddcd91bb9:5245",
-    "times/news/2026-12-21-story-1/index.html": "f9be31737845e19f:6290",
-    "times/news/index.html": "96246848a512d748:16323",
-    "times/topics/launch/index.html": "8adc94914ecf5fb5:7042",
-    "times/topics/satellites/index.html": "dc800aad86344c11:8319",
-    "times/topics/business/index.html": "c062948dc8729871:8984",
-    "times/topics/policy/index.html": "308c20249286ae28:6049",
-    "times/topics/exploration/index.html": "e8534ca942d5bd2d:7100",
-    "times/topics/technology/index.html": "a092723a25647b4a:7760",
-    "times/topics/talent/index.html": "577c674b6133235b:3892",
-    "times/topics/index.html": "3096b4fcf65fadb8:3875",
-    "times/companies/mitsubishi-electric/index.html": "3e8eb24a59f4452e:4262",
-    "times/companies/starlab-space/index.html": "85b06b404f01e6dc:4022",
-    "times/companies/skyperfect-jsat/index.html": "8806458e117f7aa6:3962",
-    "times/companies/pale-blue/index.html": "2c001407ed32b267:3971",
-    "times/companies/axelspace/index.html": "16ba30ac5dfeec28:4559",
-    "times/companies/kickspace/index.html": "dbe8dc0825a5d93c:4014",
-    "times/companies/kioxia/index.html": "4c3eff70f3980328:4219",
-    "times/companies/astroscale/index.html": "7fd5e02271ef9492:3977",
-    "times/companies/shimadzu/index.html": "280121d3d6094aaf:3935",
-    "times/companies/furukawa-electric/index.html": "cdf8ead972872d31:3959",
-    "times/companies/jamss/index.html": "9ab63b7a6ff81566:4562",
-    "times/companies/beam-technologies/index.html": "f3f6a1f63cc54fb6:4045",
-    "times/companies/senno/index.html": "774dbbc840a4f22c:3997",
-    "times/companies/leo-japan/index.html": "db2f81a8c9896374:3969",
-    "times/companies/kddi/index.html": "1a012e36148f75b6:3941",
-    "times/companies/chiyoda/index.html": "37f15ba3367d1fd3:4234",
-    "times/companies/rocket-lab/index.html": "1ac5adb1adaf5b49:4275",
-    "times/companies/arianespace/index.html": "45faee0dc2377ddd:3991",
-    "times/companies/synspective/index.html": "2779e5f42b3b3104:3998",
-    "times/companies/space-cotan/index.html": "8da4d7aed5b40366:3996",
-    "times/companies/nec/index.html": "4cd2142abb9709ce:4214",
-    "times/companies/tenchijin/index.html": "2eba9cf0753a7a50:3943",
-    "times/companies/terra-drone/index.html": "7c9f800c0a03b57c:3970",
-    "times/companies/spacex/index.html": "454133ca605fb9be:3941",
-    "times/companies/thales-alenia-space/index.html": "ebf3fa6368ffc493:4062",
-    "times/companies/planet-labs/index.html": "a5f2229a882fc542:3972",
-    "times/companies/jaxa/index.html": "19488ed85d3d067c:6153",
-    "times/companies/nasa/index.html": "d83bd209c044c799:6141",
-    "times/companies/esa/index.html": "e5d6d2d60a9010b2:4510",
-    "times/companies/cabinet-secretariat/index.html": "1f0212d235f0669a:4192",
-    "times/companies/cabinet-office/index.html": "09f44099f7133f55:3955",
-    "times/companies/mof/index.html": "4e635591727c6a3d:3933",
-    "times/companies/tokyo/index.html": "579f9dac6fe0fbb4:3898",
-    "times/companies/okayama-u/index.html": "24580f329296a1e6:3955",
-    "times/companies/tokyo-u/index.html": "917e4243075186af:4197",
-    "times/companies/kyoto-u/index.html": "e050a3de1f6ab4d2:3938",
-    "times/companies/fukushima-city/index.html": "3652ef7a5ed1da06:3953",
-    "times/companies/prime-minister-office/index.html": "dfa7a1fdac390d91:3914",
-    "times/companies/us-senate-commerce/index.html": "855b09a24b71aea6:4027",
-    "times/companies/tanaka-precious-metals/index.html": "a25d4777c383732f:3986",
-    "times/companies/nagoya-city-u/index.html": "4a3631df35452347:3968",
-    "times/companies/space-bd/index.html": "2d0a5c0ad9a81fd6:4241",
-    "times/companies/industrial-x/index.html": "fb8b3661dcb967d1:4006",
-    "times/companies/arkedge-space/index.html": "b54ede812ce20229:4002",
-    "times/companies/eta-space/index.html": "efa5fe8d3c8ad895:4242",
-    "times/companies/mod-jp/index.html": "3825ba20ea287e00:3913",
-    "times/companies/riken/index.html": "122dc537ab6b9dab:3935",
-    "times/companies/hamamatsu-photonics/index.html": "61963f57add90573:3969",
-    "times/companies/index.html": "b525f326d725424e:6607"
+    "times/news/2026-12-29-story-5/index.html": "1d23501fabcb0ce7:7527",
+    "times/news/2026-12-29-story-4/index.html": "858ec9934f203843:8208",
+    "times/news/2026-12-29-story-3/index.html": "46d851f331fa4ecf:7313",
+    "times/news/2026-12-29-story-2/index.html": "bb16f67f6ea46b6b:7405",
+    "times/news/2026-12-29-story-1/index.html": "0f7c053d9e75ffb1:7915",
+    "times/news/2026-12-28-story-6/index.html": "0b4f3385b5bbd539:7545",
+    "times/news/2026-12-28-story-5/index.html": "6e2039979c30ceff:7855",
+    "times/news/2026-12-28-story-4/index.html": "3ebb5893a213bd93:7390",
+    "times/news/2026-12-28-story-3/index.html": "2b95d6fd98129439:7486",
+    "times/news/2026-12-28-story-2/index.html": "72deaacf56b65ab3:8141",
+    "times/news/2026-12-28-story-1/index.html": "c3f201bb99d89383:7978",
+    "times/news/weekly-2026-12-25-story-15/index.html": "4dca3be447c38ee8:7549",
+    "times/news/weekly-2026-12-25-story-11/index.html": "526db9292f4bab81:7204",
+    "times/news/weekly-2026-12-25-story-10/index.html": "eb04bebbb9f8f657:7175",
+    "times/news/weekly-2026-12-25-story-3/index.html": "9aec7aa318ca5a23:7357",
+    "times/news/2026-12-25-story-6/index.html": "f5d0c3b1f6586759:7937",
+    "times/news/2026-12-25-story-5/index.html": "86e869c9f91c54ad:7455",
+    "times/news/2026-12-25-story-4/index.html": "3a927670aa9b5bf4:7253",
+    "times/news/2026-12-25-story-3/index.html": "20b05b707c1c690c:7316",
+    "times/news/2026-12-25-story-2/index.html": "0e7246c7df3a50df:7983",
+    "times/news/2026-12-25-story-1/index.html": "b67efe2bc054685b:7658",
+    "times/news/2026-12-24-story-6/index.html": "ee71e9abdd97333f:7496",
+    "times/news/2026-12-24-story-5/index.html": "b95830bfb30f6d3f:7610",
+    "times/news/2026-12-24-story-4/index.html": "1d01280c0d19db00:8120",
+    "times/news/2026-12-24-story-3/index.html": "c90df2c5f2027389:7241",
+    "times/news/2026-12-24-story-2/index.html": "da737d1cec45a454:7505",
+    "times/news/2026-12-24-story-1/index.html": "40b9eb3754d054cf:7584",
+    "times/news/2026-12-23-story-5/index.html": "a67fed66eddd674a:7382",
+    "times/news/2026-12-23-story-4/index.html": "ef5819107ac137c8:7672",
+    "times/news/2026-12-23-story-3/index.html": "922764208083126c:8041",
+    "times/news/2026-12-23-story-2/index.html": "405720af5bfe88e7:7324",
+    "times/news/2026-12-23-story-1/index.html": "e0371dfa717cf066:7328",
+    "times/news/2026-12-22-story-4/index.html": "382d91aea0116ae2:7498",
+    "times/news/2026-12-22-story-3/index.html": "268ffb4e755f9ee2:7769",
+    "times/news/2026-12-22-story-2/index.html": "317e5ef406b525e8:7603",
+    "times/news/2026-12-22-story-1/index.html": "5fd8f77c7f67bcf8:7408",
+    "times/news/2026-12-21-story-4/index.html": "bacd59fa61a0b8e2:7460",
+    "times/news/2026-12-21-story-3/index.html": "cd338410324876c8:7651",
+    "times/news/2026-12-21-story-2/index.html": "3a8235902715ffbc:7742",
+    "times/news/2026-12-21-story-1/index.html": "2e73103d303fd7f1:9476",
+    "times/news/index.html": "8e16944be6ad5c97:22695",
+    "times/topics/launch/index.html": "33e5ed9335498beb:9691",
+    "times/topics/satellites/index.html": "629fe909063c40b5:11499",
+    "times/topics/business/index.html": "a50041db688d117f:12449",
+    "times/topics/policy/index.html": "79bdedb1b5fe6edd:8288",
+    "times/topics/exploration/index.html": "a8a4d410d40f27a4:9762",
+    "times/topics/technology/index.html": "60ce99b246ddfa3e:10679",
+    "times/topics/talent/index.html": "f97c64bf096568bb:5175",
+    "times/topics/index.html": "be07dc39659dd8c1:4780",
+    "times/companies/mitsubishi-electric/index.html": "cab8b8d8ea83c5ec:5757",
+    "times/companies/starlab-space/index.html": "1d2d4ef8cfe96ae0:5402",
+    "times/companies/skyperfect-jsat/index.html": "a72129a6efae2a1a:5321",
+    "times/companies/pale-blue/index.html": "5540b78681ea994e:5324",
+    "times/companies/axelspace/index.html": "e1f839cbfcfc7d83:6172",
+    "times/companies/kickspace/index.html": "cf7da739d6169c29:5396",
+    "times/companies/kioxia/index.html": "defb65e3db01d9fb:5672",
+    "times/companies/astroscale/index.html": "cd673ef97dc887f1:5322",
+    "times/companies/shimadzu/index.html": "c4610a0017606c68:5264",
+    "times/companies/furukawa-electric/index.html": "a5c36087755dcb27:5319",
+    "times/companies/jamss/index.html": "2ce2f558fbff6a70:6156",
+    "times/companies/beam-technologies/index.html": "10dc92f65a82894a:5446",
+    "times/companies/senno/index.html": "eccc02cbb4b84803:5346",
+    "times/companies/leo-japan/index.html": "38a177cb06f4065f:5306",
+    "times/companies/kddi/index.html": "f9ae11f209596ade:5251",
+    "times/companies/chiyoda/index.html": "d44d028dbc10a1f5:5699",
+    "times/companies/rocket-lab/index.html": "e3d745a3151a6be3:5765",
+    "times/companies/arianespace/index.html": "ce238bca6c775832:5350",
+    "times/companies/synspective/index.html": "25026b8a2e8b364e:5360",
+    "times/companies/space-cotan/index.html": "7af19d3cada5a28c:5355",
+    "times/companies/nec/index.html": "15f7c3d504fcdf11:5653",
+    "times/companies/tenchijin/index.html": "0656ca0823d4e668:5257",
+    "times/companies/terra-drone/index.html": "c493b5c976519d71:5311",
+    "times/companies/spacex/index.html": "2918b1f3e55a3c77:5278",
+    "times/companies/thales-alenia-space/index.html": "1eeb5aae509903b2:5477",
+    "times/companies/planet-labs/index.html": "dcaa6e7826cc3450:5331",
+    "times/companies/jaxa/index.html": "de8ce787cbe60fb7:8406",
+    "times/companies/nasa/index.html": "3efd6a23067964ab:8403",
+    "times/companies/esa/index.html": "94b73ef7f17f0df3:6078",
+    "times/companies/cabinet-secretariat/index.html": "21703a876e31fa83:5681",
+    "times/companies/cabinet-office/index.html": "6f2377b552fea655:5292",
+    "times/companies/mof/index.html": "0302011eabed7cfe:5237",
+    "times/companies/tokyo/index.html": "fa693e2630e0ddaa:5213",
+    "times/companies/okayama-u/index.html": "c2f89f78190e39c4:5284",
+    "times/companies/tokyo-u/index.html": "06d70f978c93540b:5659",
+    "times/companies/kyoto-u/index.html": "a3e8bfc6551e7a7a:5259",
+    "times/companies/fukushima-city/index.html": "d24e3e933800cf27:5282",
+    "times/companies/prime-minister-office/index.html": "d57a6a58d5114c50:5276",
+    "times/companies/us-senate-commerce/index.html": "db4fdf5c691f2ea8:5421",
+    "times/companies/tanaka-precious-metals/index.html": "b8e192569242c51e:5365",
+    "times/companies/nagoya-city-u/index.html": "fd5e311552df66cd:5320",
+    "times/companies/space-bd/index.html": "36ddfa0d00d3a885:5712",
+    "times/companies/industrial-x/index.html": "c1d0c752a53411be:5374",
+    "times/companies/arkedge-space/index.html": "148ed75880585230:5369",
+    "times/companies/eta-space/index.html": "3aa66fdae40f924a:5730",
+    "times/companies/mod-jp/index.html": "9e5d104759bfd063:5228",
+    "times/companies/riken/index.html": "d48f405a741e4c9a:5259",
+    "times/companies/hamamatsu-photonics/index.html": "96962b4aeafddc6e:5339",
+    "times/companies/index.html": "c50db83a19e0a47e:7527"
   },
   "stats": {
     "issues": 8,

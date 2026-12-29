@@ -13,7 +13,7 @@ sitemap: false
     {% assign prefix = canonical | slice: 0, 7 %}
     {% assign extension = canonical | slice: -5, 5 %}
     {% assign include_url = false %}
-    {% if canonical == "/" or canonical == "/times/" or canonical == "/times/daily/" or canonical == "/times/weekly/" %}
+    {% if canonical == "/" or canonical == "/times/" or canonical == "/times/daily/" or canonical == "/times/weekly/" or canonical == "/times/editorial-policy/" %}
       {% assign include_url = true %}
     {% elsif prefix == "/times/" and extension == ".html" %}
       {% assign filename = canonical | remove_first: "/times/" %}
