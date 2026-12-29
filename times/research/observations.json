@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "methodVersion": "1.0",
+  "methodVersion": "1.1",
   "scope": "SPACE HR Times公開号の掲載実績。初掲載月の一意記事を集計。市場全体の調査ではない。",
   "total": {
     "issues": 8,
@@ -907,10 +907,41 @@
     }
   ],
   "jobs": [],
+  "employmentReferences": [
+    {
+      "id": "sjac-space-equipment-employment-2024",
+      "kind": "EXTERNAL_REPORTED_HEADCOUNT",
+      "publisher": "一般社団法人日本航空宇宙工業会（SJAC）",
+      "report": "令和7年度 宇宙機器産業実態調査報告書 概要",
+      "publishedOn": "2026-06",
+      "url": "https://www.sjac.or.jp/wp-content/uploads/2026/10/5_R7_uchu.pdf#page=15",
+      "location": "15–16ページ（表8・表8.2）、1ページ（調査対象）",
+      "scope": "国内の宇宙機器産業に携わる企業を対象とした調査の回答集計（全項目回答企業は全体の約6割）。宇宙産業全体の雇用者数ではない。",
+      "unit": "人",
+      "series": [
+        {
+          "fiscalYear": 2022,
+          "value": 8891,
+          "status": "reported"
+        },
+        {
+          "fiscalYear": 2023,
+          "value": null,
+          "status": "notSurveyed"
+        },
+        {
+          "fiscalYear": 2024,
+          "value": 7511,
+          "status": "reported"
+        }
+      ],
+      "comparability": "2023年度は調査未実施。2024年度から調査内容が変更されたため、2022年度との増減を宇宙産業全体の雇用増減・同一企業比較として扱わない。"
+    }
+  ],
   "revisedOn": "2026-12-30",
   "pageRevisions": {
     "/times/research/": {
-      "signature": "8384f4c5:1274",
+      "signature": "84521771:1279",
       "updated": "2026-12-30"
     },
     "/times/research/companies/": {
@@ -922,7 +953,7 @@
       "updated": "2026-12-30"
     },
     "/times/research/jobs/": {
-      "signature": "f1fd4f6f:1093",
+      "signature": "c88a96c4:1988",
       "updated": "2026-12-30"
     },
     "/times/research/monthly/": {
