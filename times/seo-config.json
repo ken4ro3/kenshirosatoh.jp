@@ -287,6 +287,57 @@
       "name": "名古屋市立大学",
       "kind": "organization",
       "aliases": []
+    },
+    {
+      "id": "space-bd",
+      "name": "Space BD",
+      "kind": "company",
+      "aliases": [
+        "スペースBD"
+      ]
+    },
+    {
+      "id": "industrial-x",
+      "name": "INDUSTRIAL-X",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "arkedge-space",
+      "name": "アークエッジ・スペース",
+      "kind": "company",
+      "aliases": [
+        "ArkEdge Space",
+        "アークエッジスペース"
+      ]
+    },
+    {
+      "id": "eta-space",
+      "name": "Eta Space",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "mod-jp",
+      "name": "防衛省",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "riken",
+      "name": "理化学研究所",
+      "kind": "organization",
+      "aliases": [
+        "RIKEN"
+      ]
+    },
+    {
+      "id": "hamamatsu-photonics",
+      "name": "浜松ホトニクス",
+      "kind": "company",
+      "aliases": [
+        "Hamamatsu Photonics"
+      ]
     }
   ],
   "duplicates": {
@@ -321,7 +372,8 @@
     ],
     "times/2026-12-25.html#story-2": [
       "axelspace",
-      "kioxia"
+      "kioxia",
+      "space-bd"
     ],
     "times/weekly-2026-12-25.html#story-13": [
       "arianespace"
@@ -334,6 +386,36 @@
       "chiyoda",
       "tanaka-precious-metals",
       "nagoya-city-u"
+    ],
+    "times/2026-12-28.html#story-2": [
+      "jaxa",
+      "industrial-x",
+      "arkedge-space",
+      "nec",
+      "mitsubishi-electric"
+    ],
+    "times/2026-12-22.html#story-2": [
+      "axelspace",
+      "space-bd"
+    ],
+    "times/2026-12-21.html#story-4": [
+      "eta-space",
+      "nasa"
+    ],
+    "times/weekly-2026-12-25.html#story-12": [
+      "eta-space",
+      "nasa"
+    ],
+    "times/2026-12-23.html#story-2": [
+      "mod-jp"
+    ],
+    "times/2026-12-24.html#story-2": [
+      "jamss"
+    ],
+    "times/weekly-2026-12-25.html#story-9": [
+      "tokyo-u",
+      "riken",
+      "hamamatsu-photonics"
     ]
   }
 }
