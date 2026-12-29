@@ -29,7 +29,8 @@ sitemap: false
       {% endunless %}
     {% endif %}
   {% endfor %}
-  {% for canonical in site.data.space_hr_seo.indexable %}
+  {% assign discovery_paths = site.data.space_hr_seo.indexable | concat: site.data.space_hr_research.indexable %}
+  {% for canonical in discovery_paths %}
     {% assign key = canonical | prepend: "|" | append: "|" %}
     {% unless seen contains key %}
       <url><loc>https://kenshirosatoh.jp{{ canonical | xml_escape }}</loc></url>

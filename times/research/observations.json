@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "methodVersion": "1.0",
+  "scope": "SPACE HR Times公開号の掲載実績。初掲載月の一意記事を集計。市場全体の調査ではない。",
+  "total": {
+    "issues": 8,
+    "stories": 40,
+    "occurrences": 51,
+    "companies": [
+      {
+        "id": "axelspace",
+        "name": "アクセルスペース",
+        "count": 3
+      },
+      {
+        "id": "jamss",
+        "name": "有人宇宙システム",
+        "count": 3
+      },
+      {
+        "id": "eta-space",
+        "name": "Eta Space",
+        "count": 2
+      },
+      {
+        "id": "nec",
+        "name": "NEC",
+        "count": 2
+      },
+      {
+        "id": "rocket-lab",
+        "name": "Rocket Lab",
+        "count": 2
+      },
+      {
+        "id": "space-bd",
+        "name": "Space BD",
+        "count": 2
+      },
+      {
+        "id": "kioxia",
+        "name": "キオクシア",
+        "count": 2
+      },
+      {
+        "id": "mitsubishi-electric",
+        "name": "三菱電機",
+        "count": 2
+      },
+      {
+        "id": "chiyoda",
+        "name": "千代田化工建設",
+        "count": 2
+      },
+      {
+        "id": "arianespace",
+        "name": "Arianespace",
+        "count": 1
+      },
+      {
+        "id": "beam-technologies",
+        "name": "BEAM Technologies",
+        "count": 1
+      },
+      {
+        "id": "industrial-x",
+        "name": "INDUSTRIAL-X",
+        "count": 1
+      },
+      {
+        "id": "kddi",
+        "name": "KDDI",
+        "count": 1
+      },
+      {
+        "id": "pale-blue",
+        "name": "Pale Blue",
+        "count": 1
+      },
+      {
+        "id": "planet-labs",
+        "name": "Planet Labs",
+        "count": 1
+      },
+      {
+        "id": "space-cotan",
+        "name": "SPACE COTAN",
+        "count": 1
+      },
+      {
+        "id": "spacex",
+        "name": "SpaceX",
+        "count": 1
+      },
+      {
+        "id": "starlab-space",
+        "name": "Starlab Space",
+        "count": 1
+      },
+      {
+        "id": "synspective",
+        "name": "Synspective",
+        "count": 1
+      },
+      {
+        "id": "thales-alenia-space",
+        "name": "Thales Alenia Space",
+        "count": 1
+      },
+      {
+        "id": "arkedge-space",
+        "name": "アークエッジ・スペース",
+        "count": 1
+      },
+      {
+        "id": "astroscale",
+        "name": "アストロスケール",
+        "count": 1
+      },
+      {
+        "id": "kickspace",
+        "name": "キックスペーステクノロジーズ",
+        "count": 1
+      },
+      {
+        "id": "skyperfect-jsat",
+        "name": "スカパーJSAT",
+        "count": 1
+      },
+      {
+        "id": "senno",
+        "name": "センノ・セラピューティクス",
+        "count": 1
+      },
+      {
+        "id": "terra-drone",
+        "name": "テラドローン",
+        "count": 1
+      },
+      {
+        "id": "furukawa-electric",
+        "name": "古河電気工業",
+        "count": 1
+      },
+      {
+        "id": "tenchijin",
+        "name": "天地人",
+        "count": 1
+      },
+      {
+        "id": "tanaka-precious-metals",
+        "name": "田中貴金属工業",
+        "count": 1
+      },
+      {
+        "id": "shimadzu",
+        "name": "島津製作所",
+        "count": 1
+      },
+      {
+        "id": "leo-japan",
+        "name": "日本低軌道社中",
+        "count": 1
+      },
+      {
+        "id": "hamamatsu-photonics",
+        "name": "浜松ホトニクス",
+        "count": 1
+      }
+    ],
+    "topics": [
+      {
+        "id": "launch",
+        "name": "ロケット・宇宙輸送",
+        "count": 11
+      },
+      {
+        "id": "satellites",
+        "name": "人工衛星・地球観測",
+        "count": 15
+      },
+      {
+        "id": "business",
+        "name": "宇宙ビジネス・軌道上サービス",
+        "count": 17
+      },
+      {
+        "id": "policy",
+        "name": "宇宙政策・産業支援",
+        "count": 8
+      },
+      {
+        "id": "exploration",
+        "name": "月・惑星探査・宇宙科学",
+        "count": 11
+      },
+      {
+        "id": "technology",
+        "name": "航空宇宙技術・研究開発",
+        "count": 13
+      },
+      {
+        "id": "talent",
+        "name": "宇宙人材・組織",
+        "count": 1
+      }
+    ],
+    "capital": 9
+  },
+  "months": [
+    {
+      "month": "2026-12",
+      "firstIssue": "2026-12-21",
+      "lastIssue": "2026-12-29",
+      "status": "暫定集計",
+      "issueCount": 8,
+      "occurrences": 51,
+      "newStories": 40,
+      "region": {
+        "domestic": 26,
+        "overseas": 14
+      },
+      "topics": [
+        {
+          "id": "launch",
+          "name": "ロケット・宇宙輸送",
+          "count": 11
+        },
+        {
+          "id": "satellites",
+          "name": "人工衛星・地球観測",
+          "count": 15
+        },
+        {
+          "id": "business",
+          "name": "宇宙ビジネス・軌道上サービス",
+          "count": 17
+        },
+        {
+          "id": "policy",
+          "name": "宇宙政策・産業支援",
+          "count": 8
+        },
+        {
+          "id": "exploration",
+          "name": "月・惑星探査・宇宙科学",
+          "count": 11
+        },
+        {
+          "id": "technology",
+          "name": "航空宇宙技術・研究開発",
+          "count": 13
+        },
+        {
+          "id": "talent",
+          "name": "宇宙人材・組織",
+          "count": 1
+        }
+      ],
+      "companies": [
+        {
+          "id": "axelspace",
+          "name": "アクセルスペース",
+          "count": 3
+        },
+        {
+          "id": "jamss",
+          "name": "有人宇宙システム",
+          "count": 3
+        },
+        {
+          "id": "eta-space",
+          "name": "Eta Space",
+          "count": 2
+        },
+        {
+          "id": "nec",
+          "name": "NEC",
+          "count": 2
+        },
+        {
+          "id": "rocket-lab",
+          "name": "Rocket Lab",
+          "count": 2
+        },
+        {
+          "id": "space-bd",
+          "name": "Space BD",
+          "count": 2
+        },
+        {
+          "id": "kioxia",
+          "name": "キオクシア",
+          "count": 2
+        },
+        {
+          "id": "mitsubishi-electric",
+          "name": "三菱電機",
+          "count": 2
+        },
+        {
+          "id": "chiyoda",
+          "name": "千代田化工建設",
+          "count": 2
+        },
+        {
+          "id": "arianespace",
+          "name": "Arianespace",
+          "count": 1
+        },
+        {
+          "id": "beam-technologies",
+          "name": "BEAM Technologies",
+          "count": 1
+        },
+        {
+          "id": "industrial-x",
+          "name": "INDUSTRIAL-X",
+          "count": 1
+        },
+        {
+          "id": "kddi",
+          "name": "KDDI",
+          "count": 1
+        },
+        {
+          "id": "pale-blue",
+          "name": "Pale Blue",
+          "count": 1
+        },
+        {
+          "id": "planet-labs",
+          "name": "Planet Labs",
+          "count": 1
+        },
+        {
+          "id": "space-cotan",
+          "name": "SPACE COTAN",
+          "count": 1
+        },
+        {
+          "id": "spacex",
+          "name": "SpaceX",
+          "count": 1
+        },
+        {
+          "id": "starlab-space",
+          "name": "Starlab Space",
+          "count": 1
+        },
+        {
+          "id": "synspective",
+          "name": "Synspective",
+          "count": 1
+        },
+        {
+          "id": "thales-alenia-space",
+          "name": "Thales Alenia Space",
+          "count": 1
+        },
+        {
+          "id": "arkedge-space",
+          "name": "アークエッジ・スペース",
+          "count": 1
+        },
+        {
+          "id": "astroscale",
+          "name": "アストロスケール",
+          "count": 1
+        },
+        {
+          "id": "kickspace",
+          "name": "キックスペーステクノロジーズ",
+          "count": 1
+        },
+        {
+          "id": "skyperfect-jsat",
+          "name": "スカパーJSAT",
+          "count": 1
+        },
+        {
+          "id": "senno",
+          "name": "センノ・セラピューティクス",
+          "count": 1
+        },
+        {
+          "id": "terra-drone",
+          "name": "テラドローン",
+          "count": 1
+        },
+        {
+          "id": "furukawa-electric",
+          "name": "古河電気工業",
+          "count": 1
+        },
+        {
+          "id": "tenchijin",
+          "name": "天地人",
+          "count": 1
+        },
+        {
+          "id": "tanaka-precious-metals",
+          "name": "田中貴金属工業",
+          "count": 1
+        },
+        {
+          "id": "shimadzu",
+          "name": "島津製作所",
+          "count": 1
+        },
+        {
+          "id": "leo-japan",
+          "name": "日本低軌道社中",
+          "count": 1
+        },
+        {
+          "id": "hamamatsu-photonics",
+          "name": "浜松ホトニクス",
+          "count": 1
+        }
+      ],
+      "capitalCount": 9,
+      "analysis": [
+        {
+          "month": "2026-12",
+          "title": "衛星開発の共通基盤・部品供給へ広がる研究開発",
+          "fact": "衛星開発・製造のデジタル化に関する基金採択と、キオクシアを中心とする宇宙用SSDの研究開始・協力体制が公表された。",
+          "interpretation": "衛星本体だけでなく、共通の開発環境や異業種の部品技術を取り込む動きが重要になる可能性がある。採択・共同研究は実用化や売上を示さない。",
+          "watch": "実証目標、成果公開、量産・運用への移行、システム統合に関わる能力の具体化。",
+          "evidence": [
+            {
+              "url": "/times/news/2026-12-28-story-2/",
+              "title": "衛星のデジタル開発・製造を支援、基金で4課題を採択"
+            },
+            {
+              "url": "/times/news/2026-12-22-story-2/",
+              "title": "キオクシア、低軌道向けSSDの研究開発を開始"
+            },
+            {
+              "url": "/times/news/2026-12-25-story-2/",
+              "title": "アクセルスペース、宇宙用SSDの研究に運用知見を提供"
+            }
+          ]
+        },
+        {
+          "month": "2026-12",
+          "title": "ポストISSに向け、資本・契約・技術実証が並行",
+          "fact": "商業宇宙ステーション事業への出資、自律運用等の契約獲得、液体酸素実証衛星の打上げ、軌道上実証契約の合意解約が公表された。",
+          "interpretation": "低軌道利用では資金確保と技術開発、契約遂行を別の段階として観測する必要がある。個別の案件から市場全体の成長・採用増を断定できない。",
+          "watch": "顧客契約、実証結果、技術運用・プロジェクト管理の体制について追加公表を追う。",
+          "evidence": [
+            {
+              "url": "/times/news/2026-12-24-story-1/",
+              "title": "三菱電機、Starlabに出資してポストISSの事業を視野に"
+            },
+            {
+              "url": "/times/news/2026-12-23-story-1/",
+              "title": "アストロスケール米国子会社、約42億円の新規契約"
+            },
+            {
+              "url": "/times/news/2026-12-24-story-4/",
+              "title": "Rocket Lab、液体酸素管理の実証衛星を打ち上げ"
+            },
+            {
+              "url": "/times/news/2026-12-21-story-2/",
+              "title": "Pale Blueとアクセルスペース、軌道上実証契約を合意解約"
+            }
+          ]
+        },
+        {
+          "month": "2026-12",
+          "title": "宇宙輸送の拡大を支える地上設備と人材基盤",
+          "fact": "九州の射場整備・人材育成目標、政府の複数年度打上げまとめ調達の予算案、北海道の射場設備の試験進捗が掲載された。",
+          "interpretation": "輸送能力を機体開発だけでなく、射場・調達・安全運用・人材育成の組み合わせとして捉えることが有用。育成目標は採用実績ではなく、予算案・試験は運用開始を示さない。",
+          "watch": "予算成立、契約・設備の進捗、育成目標の実績、公開求人の継続観測。",
+          "evidence": [
+            {
+              "url": "/times/news/2026-12-25-story-1/",
+              "title": "九州の射場整備計画、官民設備投資380億円を目標に"
+            },
+            {
+              "url": "/times/news/2026-12-28-story-1/",
+              "title": "宇宙戦略基金の一括計上と政府の打上げまとめ調達へ"
+            },
+            {
+              "url": "/times/news/2026-12-28-story-3/",
+              "title": "北海道の射場基盤開発、配管のロボット接続を試験"
+            }
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "url": "/times/news/2026-12-21-story-1/",
+          "title": "宇宙戦略基金、月通信と低軌道利用の5課題を採択",
+          "date": "2026-12-21",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-21-story-2/",
+          "title": "Pale Blueとアクセルスペース、軌道上実証契約を合意解約",
+          "date": "2026-12-21",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-21-story-3/",
+          "title": "大学の衛星開発経験を事業に、キックスペースがJAXA支援制度の名称使用許可を発表",
+          "date": "2026-12-21",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-21-story-4/",
+          "title": "NASA支援のLOXSAT、軌道上で液体酸素の流体管理を検証へ",
+          "date": "2026-12-21",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-22-story-1/",
+          "title": "スカパーJSAT、独自の地球観測衛星群の構築へ",
+          "date": "2026-12-22",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-22-story-2/",
+          "title": "キオクシア、低軌道向けSSDの研究開発を開始",
+          "date": "2026-12-22",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-22-story-3/",
+          "title": "SLIMの観測成果、月内部の岩石研究につながる2論文に",
+          "date": "2026-12-22",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-22-story-4/",
+          "title": "次世代Galileo、軌道上で信号を更新できる設計へ",
+          "date": "2026-12-22",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-23-story-1/",
+          "title": "アストロスケール米国子会社、約42億円の新規契約",
+          "date": "2026-12-23",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-23-story-2/",
+          "title": "H3ロケット12号機、SDA衛星の打ち上げ計画を公表",
+          "date": "2026-12-23",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-23-story-3/",
+          "title": "島津製作所など、宇宙利用を想定した光格子時計の開発へ",
+          "date": "2026-12-23",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-23-story-4/",
+          "title": "JAMSSなど4機関、軌道上製造の基盤技術を共同開発",
+          "date": "2026-12-23",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-23-story-5/",
+          "title": "ESAのHera、別の小惑星への追加探査を計画",
+          "date": "2026-12-23",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-24-story-1/",
+          "title": "三菱電機、Starlabに出資してポストISSの事業を視野に",
+          "date": "2026-12-24",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-24-story-2/",
+          "title": "千代田化工建設、宇宙製造設備の自動化に取り組む",
+          "date": "2026-12-24",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-24-story-3/",
+          "title": "すばるの可視光観測を活用、初期宇宙のブラックホール候補352天体",
+          "date": "2026-12-24",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-24-story-4/",
+          "title": "Rocket Lab、液体酸素管理の実証衛星を打ち上げ",
+          "date": "2026-12-24",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-24-story-5/",
+          "title": "Artemis III、ロケット試験とOrion製造が進展",
+          "date": "2026-12-24",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-24-story-6/",
+          "title": "欧州気象衛星打ち上げ、2027年1月初旬に延期",
+          "date": "2026-12-24",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-25-story-1/",
+          "title": "九州の射場整備計画、官民設備投資380億円を目標に",
+          "date": "2026-12-25",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-25-story-2/",
+          "title": "アクセルスペース、宇宙用SSDの研究に運用知見を提供",
+          "date": "2026-12-25",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-25-story-3/",
+          "title": "秋田の河川氾濫、衛星による浸水推定が翌朝の対応を支援",
+          "date": "2026-12-25",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-25-story-4/",
+          "title": "あらせ観測データ、電子の急加速を説明する理論を支持",
+          "date": "2026-12-25",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-25-story-5/",
+          "title": "ISS冷却系の修理、追加の船外活動が必要に",
+          "date": "2026-12-25",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-25-story-6/",
+          "title": "米NASA授権法案に2032年までのISS支援延長",
+          "date": "2026-12-25",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/weekly-2026-12-25-story-10/",
+          "title": "東京都、宇宙関連の開発支援対象7事業を決定",
+          "date": "2026-12-25",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/weekly-2026-12-25-story-11/",
+          "title": "SpaceX、Starshipの上下両段を回収したと発表",
+          "date": "2026-12-25",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/weekly-2026-12-25-story-15/",
+          "title": "NASA、Roman宇宙望遠鏡の恒星光抑制技術で目標達成",
+          "date": "2026-12-25",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/weekly-2026-12-25-story-3/",
+          "title": "政府、新たな国家安全保障戦略を決定",
+          "date": "2026-12-25",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-28-story-1/",
+          "title": "宇宙戦略基金の一括計上と政府の打上げまとめ調達へ",
+          "date": "2026-12-28",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-28-story-2/",
+          "title": "衛星のデジタル開発・製造を支援、基金で4課題を採択",
+          "date": "2026-12-28",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-28-story-3/",
+          "title": "北海道の射場基盤開発、配管のロボット接続を試験",
+          "date": "2026-12-28",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-28-story-4/",
+          "title": "MMX搭載のレーザー高度計、宇宙空間で正常動作を確認",
+          "date": "2026-12-28",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-28-story-5/",
+          "title": "Rocket Lab、年内26ミッションの成功を報告",
+          "date": "2026-12-28",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-28-story-6/",
+          "title": "ISS冷却ポンプ交換が前進、流体配管の接続は今後",
+          "date": "2026-12-28",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-29-story-1/",
+          "title": "天地人、不正アクセスの続報を公表",
+          "date": "2026-12-29",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-29-story-2/",
+          "title": "JAXA主導の防災実証で、ドローンの運航情報を共有",
+          "date": "2026-12-29",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-29-story-3/",
+          "title": "JAXAが支援先6社の事業交流を報告",
+          "date": "2026-12-29",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-29-story-4/",
+          "title": "イタリアのIRIDE、レーダー衛星6機を軌道へ",
+          "date": "2026-12-29",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-29-story-5/",
+          "title": "Artemis III、SLSの部分構成を射点へ搬出",
+          "date": "2026-12-29",
+          "region": "海外"
+        }
+      ],
+      "revisedOn": "2026-12-30"
+    }
+  ],
+  "capital": [
+    {
+      "storyId": "2026-12-28-story-1",
+      "month": "2026-12",
+      "date": "2026-12-28",
+      "type": "budget",
+      "stage": "予算政府案",
+      "subject": "宇宙戦略基金・政府の打上げ役務",
+      "note": "初年度予算案84.8億円、国庫債務負担行為限度額1,000億円、まとめ調達事業129.9億円。各金額の性質が異なり、合算しない。",
+      "amount": null,
+      "currency": null,
+      "article": "/times/news/2026-12-28-story-1/",
+      "sources": [
+        {
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/05.pdf#page=20",
+          "name": "財務省（12月25日予算政府案）"
+        },
+        {
+          "url": "https://www8.cao.go.jp/space/plan/plan2/kaitei_fy07/081225_gaiyou.pdf",
+          "name": "内閣府（12月25日改訂工程表）"
+        }
+      ]
+    },
+    {
+      "storyId": "2026-12-28-story-2",
+      "month": "2026-12",
+      "date": "2026-12-28",
+      "type": "grant",
+      "stage": "採択公表",
+      "subject": "宇宙戦略基金・衛星開発製造",
+      "note": "4課題を選定。契約締結・交付決定後に詳細公表予定。",
+      "amount": null,
+      "currency": null,
+      "article": "/times/news/2026-12-28-story-2/",
+      "sources": [
+        {
+          "url": "https://fund.jaxa.jp/jigyou/",
+          "name": "JAXA・採択事業一覧（12月25日）"
+        },
+        {
+          "url": "https://fund.jaxa.jp/topics/4782/",
+          "name": "採択結果のお知らせ"
+        }
+      ]
+    },
+    {
+      "storyId": "2026-12-25-story-1",
+      "month": "2026-12",
+      "date": "2026-12-25",
+      "type": "target",
+      "stage": "設備投資目標",
+      "subject": "九州地域の射場計画",
+      "note": "2040年度までの累計目標。実行済みの投資額ではない。",
+      "amount": 38000000000,
+      "currency": "JPY",
+      "article": "/times/news/2026-12-25-story-1/",
+      "sources": [
+        {
+          "url": "https://www.cas.go.jp/jp/seisaku/chiikimirai/kankei_fukudaijin/dai10/sankou11.pdf",
+          "name": "内閣官房（12月22日付資料）"
+        }
+      ]
+    },
+    {
+      "storyId": "weekly-2026-12-25-story-10",
+      "month": "2026-12",
+      "date": "2026-12-25",
+      "type": "grant",
+      "stage": "助成対象決定",
+      "subject": "東京都・宇宙関連開発",
+      "note": "7事業を選定。支払実績や企業の資金調達額ではない。",
+      "amount": null,
+      "currency": null,
+      "article": "/times/news/weekly-2026-12-25-story-10/",
+      "sources": [
+        {
+          "url": "https://www.my.metro.tokyo.lg.jp/w/000-20261221-288355159",
+          "name": "東京都"
+        }
+      ]
+    },
+    {
+      "storyId": "2026-12-24-story-1",
+      "month": "2026-12",
+      "date": "2026-12-24",
+      "type": "equity",
+      "stage": "出資公表",
+      "subject": "三菱電機 → Starlab Space",
+      "note": "金額は当該公開記事に記載なし。サービス受注ではない。",
+      "amount": null,
+      "currency": null,
+      "article": "/times/news/2026-12-24-story-1/",
+      "sources": [
+        {
+          "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/1223_ds/",
+          "name": "三菱電機（12月23日）"
+        }
+      ]
+    },
+    {
+      "storyId": "2026-12-23-story-1",
+      "month": "2026-12",
+      "date": "2026-12-23",
+      "type": "contract",
+      "stage": "契約獲得",
+      "subject": "アストロスケール米国子会社",
+      "note": "契約額であり、当期売上・資金調達額ではない。",
+      "amount": 26100000,
+      "currency": "USD",
+      "article": "/times/news/2026-12-23-story-1/",
+      "sources": [
+        {
+          "url": "https://tdnet-pdf.kabutan.jp/20261222/140120261222500646.pdf",
+          "name": "アストロスケールHD（12月22日・適時開示PDF）"
+        }
+      ]
+    },
+    {
+      "storyId": "2026-12-22-story-2",
+      "month": "2026-12",
+      "date": "2026-12-22",
+      "type": "grant",
+      "stage": "補助金交付決定",
+      "subject": "キオクシア・宇宙用SSD",
+      "note": "補助金交付決定と研究開始を公表。交付決定は支払実績ではない。金額は当該公開記事に記載なし。",
+      "amount": null,
+      "currency": null,
+      "article": "/times/news/2026-12-22-story-2/",
+      "sources": [
+        {
+          "url": "https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html",
+          "name": "キオクシア（12月21日）"
+        }
+      ]
+    },
+    {
+      "storyId": "2026-12-21-story-1",
+      "month": "2026-12",
+      "date": "2026-12-21",
+      "type": "grant",
+      "stage": "採択公表",
+      "subject": "宇宙戦略基金・月通信と低軌道利用",
+      "note": "5課題を選定。交付実績・民間調達額ではない。",
+      "amount": null,
+      "currency": null,
+      "article": "/times/news/2026-12-21-story-1/",
+      "sources": [
+        {
+          "url": "https://www.jaxa.jp/topics/2026/index_j.html",
+          "name": "JAXA（12月18日）"
+        }
+      ]
+    },
+    {
+      "storyId": "2026-12-21-story-2",
+      "month": "2026-12",
+      "date": "2026-12-21",
+      "type": "contract",
+      "stage": "契約終了",
+      "subject": "Pale Blue／アクセルスペース",
+      "note": "実証契約の合意解約。新規受注・投資・損失額の確認ではない。",
+      "amount": null,
+      "currency": null,
+      "article": "/times/news/2026-12-21-story-2/",
+      "sources": [
+        {
+          "url": "https://pale-blue.co.jp/jpn_news/1536/",
+          "name": "Pale Blue（12月18日）"
+        }
+      ]
+    }
+  ],
+  "jobs": [],
+  "revisedOn": "2026-12-30",
+  "pageRevisions": {
+    "/times/research/": {
+      "signature": "8384f4c5:1274",
+      "updated": "2026-12-30"
+    },
+    "/times/research/companies/": {
+      "signature": "ab7130b0:3665",
+      "updated": "2026-12-30"
+    },
+    "/times/research/funding/": {
+      "signature": "ded7822:4238",
+      "updated": "2026-12-30"
+    },
+    "/times/research/jobs/": {
+      "signature": "f1fd4f6f:1093",
+      "updated": "2026-12-30"
+    },
+    "/times/research/monthly/": {
+      "signature": "13f08630:568",
+      "updated": "2026-12-30"
+    },
+    "/times/research/monthly/2026-12/": {
+      "signature": "f59f511c:12103",
+      "updated": "2026-12-30"
+    }
+  },
+  "indexable": [
+    "/times/research/",
+    "/times/research/companies/",
+    "/times/research/funding/",
+    "/times/research/jobs/",
+    "/times/research/monthly/",
+    "/times/research/monthly/2026-12/"
+  ]
+}
