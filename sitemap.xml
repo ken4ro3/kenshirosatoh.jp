@@ -1,0 +1,32 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {% assign static_paths = site.static_files | map: "path" %}
+  {% assign page_paths = site.html_pages | map: "url" %}
+  {% assign paths = static_paths | concat: page_paths | sort %}
+  {% assign seen = "|" %}
+  {% for path in paths %}
+    {% assign canonical = path | replace: "/index.html", "/" %}
+    {% assign prefix = canonical | slice: 0, 7 %}
+    {% assign extension = canonical | slice: -5, 5 %}
+    {% assign include_url = false %}
+    {% if canonical == "/" or canonical == "/times/" or canonical == "/times/daily/" or canonical == "/times/weekly/" %}
+      {% assign include_url = true %}
+    {% elsif prefix == "/times/" and extension == ".html" %}
+      {% assign filename = canonical | remove_first: "/times/" %}
+      {% unless filename contains "/" %}
+        {% assign include_url = true %}
+      {% endunless %}
+    {% endif %}
+    {% assign key = canonical | prepend: "|" | append: "|" %}
+    {% if include_url %}
+      {% unless seen contains key %}
+        <url><loc>https://kenshirosatoh.jp{{ canonical | xml_escape }}</loc></url>
+        {% assign seen = seen | append: canonical | append: "|" %}
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
+</urlset>
