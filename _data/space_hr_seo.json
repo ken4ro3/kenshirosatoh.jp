@@ -1,0 +1,1425 @@
+{
+  "version": 1,
+  "sources": {
+    "times/2026-12-21.html": {
+      "sha": "10c0559fdb41c0f1e073dc5b0096a185b646b388",
+      "entries": [
+        {
+          "key": "times/2026-12-21.html#story-1",
+          "path": "times/2026-12-21.html",
+          "anchor": "story-1",
+          "date": "2026-12-21",
+          "edition": "daily",
+          "tag": "国内｜政策・低軌道利用",
+          "title": "宇宙戦略基金、月通信と低軌道利用の5課題を採択",
+          "fact": [
+            "12月18日、JAXAは第3期宇宙戦略基金の実施機関を発表。月・地球間通信の地球局開発はKDDI、低軌道利用では有人宇宙システム、BEAM Technologies、センノ・セラピューティクス、日本低軌道社中が代表機関となる5課題が選ばれた。実用化決定ではない。"
+          ],
+          "insight": [
+            "宇宙は開発対象であると同時に、材料・半導体・生命科学の実験環境でもある。異分野の研究者と宇宙機・運用担当をつなぐ人材の重要性が増す可能性がある。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.jaxa.jp/topics/2026/index_j.html",
+              "name": "JAXA（12月18日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-21.html#story-2",
+          "path": "times/2026-12-21.html",
+          "anchor": "story-2",
+          "date": "2026-12-21",
+          "edition": "daily",
+          "tag": "国内｜衛星・推進",
+          "title": "Pale Blueとアクセルスペース、軌道上実証契約を合意解約",
+          "fact": [
+            "Pale Blueは12月18日、アクセルスペースとの軌道上実証契約を解約したと発表した。実証に使用する衛星固有の技術課題から、事業期間内の完了が難しいと判断したという。同社は推進機に起因する問題ではないと説明している。"
+          ],
+          "insight": [
+            "部品開発の成熟度と、衛星全体としての実証可能性は別のものだ。システム統合、品質保証、技術リスクと日程の管理が事業成立を支える。"
+          ],
+          "sources": [
+            {
+              "url": "https://pale-blue.co.jp/jpn_news/1536/",
+              "name": "Pale Blue（12月18日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-21.html#story-3",
+          "path": "times/2026-12-21.html",
+          "anchor": "story-3",
+          "date": "2026-12-21",
+          "edition": "daily",
+          "tag": "国内｜大学発スタートアップ",
+          "title": "大学の衛星開発経験を事業に、キックスペースがJAXA支援制度の名称使用許可を発表",
+          "fact": [
+            "12月18日、キックスペーステクノロジーズはJAXAパートナースタートアップの名称使用許可について公表。九州工業大学を中心とする超小型衛星VERTECSの開発で得た知見を活かし、衛星開発の各工程を支援する事業を進める。"
+          ],
+          "insight": [
+            "学生時代の実機開発経験が事業創出につながる例だ。大学のプロジェクト型教育は宇宙機開発人材の育成にも重要な接点になり得る。"
+          ],
+          "sources": [
+            {
+              "url": "https://prtimes.com/main/html/rd/p/000000010.000170697.html",
+              "name": "キックスペーステクノロジーズ（12月18日・企業発表）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-21.html#story-4",
+          "path": "times/2026-12-21.html",
+          "anchor": "story-4",
+          "date": "2026-12-21",
+          "edition": "daily",
+          "tag": "海外｜宇宙輸送",
+          "title": "NASA支援のLOXSAT、軌道上で液体酸素の流体管理を検証へ",
+          "fact": [
+            "NASAは12月18日、Eta Spaceが開発するLOXSATの計画を紹介した。低軌道で約9か月、極低温の液体酸素の貯蔵・移送などに関わる複数の技術を検証する予定。実証結果の発表ではない。"
+          ],
+          "insight": [
+            "軌道上補給の実現には熱、流体、制御を横断する設計力と、システム全体での検証が不可欠になる。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+              "name": "NASA（12月18日）"
+            }
+          ]
+        }
+      ]
+    },
+    "times/2026-12-22.html": {
+      "sha": "4e1fe1512a69e5527477abb936502e5389076468",
+      "entries": [
+        {
+          "key": "times/2026-12-22.html#story-1",
+          "path": "times/2026-12-22.html",
+          "anchor": "story-1",
+          "date": "2026-12-22",
+          "edition": "daily",
+          "tag": "国内｜地球観測",
+          "title": "スカパーJSAT、独自の地球観測衛星群の構築へ",
+          "fact": [
+            "12月21日、スカパーJSATはPlanetから調達した光学衛星の名称をJSAT Penguinと発表。グループ保有の1号機は出荷前検査を終えた。衛星群の構築を目指しており、打ち上げ・運用開始は今後の段階だ。"
+          ],
+          "insight": [
+            "衛星通信事業者が地球観測に展開する動きは、顧客向けデータ提供に加え、取得計画や衛星運用、データ品質を担う機能に注目する契機になる。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.skyperfectjsat.space/jp/news/20261221?lang=ja",
+              "name": "スカパーJSAT（12月21日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-22.html#story-2",
+          "path": "times/2026-12-22.html",
+          "anchor": "story-2",
+          "date": "2026-12-22",
+          "edition": "daily",
+          "tag": "国内｜宇宙機部品・半導体",
+          "title": "キオクシア、低軌道向けSSDの研究開発を開始",
+          "fact": [
+            "キオクシアは12月21日、宇宙戦略基金の補助金交付決定と研究開始を発表。汎用SSDを使い、放射線によるデータ誤りや温度変化、記憶素子の劣化に対応するファームウェアを開発する。アクセルスペースとSpace BDが協力する。"
+          ],
+          "insight": [
+            "地上の量産技術を宇宙で使うためには、環境への適応と信頼性の検証が必要になる。組み込みソフトウェアや半導体の経験が宇宙産業に接続する例だ。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html",
+              "name": "キオクシア（12月21日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-22.html#story-3",
+          "path": "times/2026-12-22.html",
+          "anchor": "story-3",
+          "date": "2026-12-22",
+          "edition": "daily",
+          "tag": "国内｜月探査・宇宙科学",
+          "title": "SLIMの観測成果、月内部の岩石研究につながる2論文に",
+          "fact": [
+            "JAXAや大学などの共同発表は12月21日、SLIMの科学観測に基づく2本の論文がScienceおよびScience Advancesに掲載されたと報告した。論文公開は12月18日。月マントル起源とされる岩石や着陸地点周辺の岩石の多様性を扱う。試料回収による分析ではない。"
+          ],
+          "insight": [
+            "着陸の技術的な到達点が観測科学の価値を広げた。科学者と開発・運用チームの間で研究目標をミッション要求へ落とし込む力が重要になる。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.okayama-u.ac.jp/tp/release/release_id1647.html",
+              "name": "岡山大学ほか（12月21日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-22.html#story-4",
+          "path": "times/2026-12-22.html",
+          "anchor": "story-4",
+          "date": "2026-12-22",
+          "edition": "daily",
+          "tag": "海外｜衛星測位",
+          "title": "次世代Galileo、軌道上で信号を更新できる設計へ",
+          "fact": [
+            "ESAは12月21日、次世代Galileo衛星の信号生成器の開発状況を紹介。衛星搭載の原子時計の情報から測位信号を生成し、打ち上げ後にも再設定できる設計を目指している。次世代衛星は今後の配備予定である。"
+          ],
+          "insight": [
+            "運用期間の長い衛星では、打ち上げ後の機能更新も価値になる。ハードウェア、組み込みソフトウェア、地上受信機の互換性を一体で捉えたい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+              "name": "ESA（12月21日）"
+            }
+          ]
+        }
+      ]
+    },
+    "times/2026-12-23.html": {
+      "sha": "aabf9252f2769907c89b581a130786f92b04e4ba",
+      "entries": [
+        {
+          "key": "times/2026-12-23.html#story-1",
+          "path": "times/2026-12-23.html",
+          "anchor": "story-1",
+          "date": "2026-12-23",
+          "edition": "daily",
+          "tag": "国内｜軌道上サービス",
+          "title": "アストロスケール米国子会社、約42億円の新規契約",
+          "fact": [
+            "アストロスケールホールディングスは12月22日、米国子会社が自律運用とドッキング技術の高度化に関する2,610万米ドルの契約を獲得したと開示。期間は2026年12月から2030年3月まで。収益は複数年度に計上予定で、当期売上に全額計上されるわけではない。"
+          ],
+          "insight": [
+            "宇宙機の接続・自律運用という基盤技術が複数年の契約になっている点に注目したい。実証成果と事業化の進展を分けて追う必要がある。"
+          ],
+          "sources": [
+            {
+              "url": "https://tdnet-pdf.kabutan.jp/20261222/140120261222500646.pdf",
+              "name": "アストロスケールHD（12月22日・適時開示PDF）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-23.html#story-2",
+          "path": "times/2026-12-23.html",
+          "anchor": "story-2",
+          "date": "2026-12-23",
+          "edition": "daily",
+          "tag": "国内｜宇宙輸送",
+          "title": "H3ロケット12号機、SDA衛星の打ち上げ計画を公表",
+          "fact": [
+            "JAXAは12月22日、防衛省が整備する宇宙領域把握（SDA）用衛星をH3ロケット12号機で2027年2月27日に打ち上げる計画を発表した。予定日の公表であり、打ち上げや運用の成功を示すものではない。"
+          ],
+          "insight": [
+            "宇宙輸送と衛星運用をつなぐマイルストーンとして把握したい。今後の打ち上げ結果や運用実績とは分けて評価する。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.jaxa.jp/press/2026/12/20261222-1_j.html",
+              "name": "JAXA（12月22日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-23.html#story-3",
+          "path": "times/2026-12-23.html",
+          "anchor": "story-3",
+          "date": "2026-12-23",
+          "edition": "daily",
+          "tag": "国内｜量子技術・測位",
+          "title": "島津製作所など、宇宙利用を想定した光格子時計の開発へ",
+          "fact": [
+            "島津製作所は12月22日、衛星測位システムへの依存を減らす時刻基盤を見据えた小型・長寿命の光格子時計の開発計画を公表した。宇宙戦略基金で採択された研究開発であり、衛星への搭載や目標性能の達成は今後の課題だ。"
+          ],
+          "insight": [
+            "時間情報の高精度化と供給の多様化は通信や測位にも関係する。量子・光学、精密機器、宇宙機の長期信頼性をつなぐ分野として注目したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.shimadzu.co.jp/news/2026/a97hz1trch8a5e5e.html",
+              "name": "島津製作所（12月22日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-23.html#story-4",
+          "path": "times/2026-12-23.html",
+          "anchor": "story-4",
+          "date": "2026-12-23",
+          "edition": "daily",
+          "tag": "国内｜低軌道利用・製造",
+          "title": "JAMSSなど4機関、軌道上製造の基盤技術を共同開発",
+          "fact": [
+            "有人宇宙システム（JAMSS）は12月22日、千代田化工建設、田中貴金属工業、名古屋市立大学と新素材製造のための軌道上製造基盤を開発する計画を発表した。18日に公表された宇宙戦略基金の採択について、具体的な体制を示した続報だ。"
+          ],
+          "insight": [
+            "材料や製造プロセスの知見と、宇宙で実験を運用する知見が交わる。実験装置だけでなく、搭載・安全審査・運用を支える機能にも事業機会が生まれ得る。"
+          ],
+          "sources": [
+            {
+              "url": "https://prtimes.com/main/html/rd/p/000000047.000042485.html",
+              "name": "有人宇宙システム（12月22日・企業発表）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-23.html#story-5",
+          "path": "times/2026-12-23.html",
+          "anchor": "story-5",
+          "date": "2026-12-23",
+          "edition": "daily",
+          "tag": "海外｜探査・ミッション運用",
+          "title": "ESAのHera、別の小惑星への追加探査を計画",
+          "fact": [
+            "ESAは12月22日、小惑星探査機Heraのミッションを延長すると発表した。2028年5月に別の小惑星Benguellaに接近し、同年末には現在探査する小惑星系に戻る計画。予備の推進剤と探査機の良好な状態が計画延長を可能にしたという。"
+          ],
+          "insight": [
+            "長期運用で得る経験を次の探査へ移すことは、組織の技術継承にもつながる。ミッションの追加価値は観測結果が得られてから評価したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+              "name": "ESA（12月22日）"
+            }
+          ]
+        }
+      ]
+    },
+    "times/2026-12-24.html": {
+      "sha": "51d622afa5c9feb8aad22e6507ebe6eed6a48acf",
+      "entries": [
+        {
+          "key": "times/2026-12-24.html#story-1",
+          "path": "times/2026-12-24.html",
+          "anchor": "story-1",
+          "date": "2026-12-24",
+          "edition": "daily",
+          "tag": "国内｜商業宇宙ステーション",
+          "title": "三菱電機、Starlabに出資してポストISSの事業を視野に",
+          "fact": [
+            "三菱電機は12月23日、国際宇宙ステーションの後継候補となる商業拠点を開発する米Starlab Spaceへの出資を公表した。補給機開発で培った技術を生かし、民間拠点への物資輸送や軌道上での点検・補給などの事業を目指す。今回の出資はサービス契約の獲得を意味しない。"
+          ],
+          "insight": [
+            "政府の宇宙計画に対応してきた企業が、商業拠点を中心に新たな顧客や協業先を探す動きとして注目したい。今後は輸送や保守サービスの契約内容も追う。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/1223_ds/",
+              "name": "三菱電機（12月23日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-24.html#story-2",
+          "path": "times/2026-12-24.html",
+          "anchor": "story-2",
+          "date": "2026-12-24",
+          "edition": "daily",
+          "tag": "国内｜軌道上製造",
+          "title": "千代田化工建設、宇宙製造設備の自動化に取り組む",
+          "fact": [
+            "千代田化工建設は12月23日、JAMSSを代表とする宇宙戦略基金の新素材製造基盤開発で担当する内容を公表した。実験機器を搭載する共通設備の設計を担い、AIによる設備・温度管理や自律監視などの技術を取り入れる計画だ。採択自体は既報で、今回は開発内容の追加発表となる。"
+          ],
+          "insight": [
+            "地上の設備制御や工程設計の技術を宇宙実験へ生かせる可能性がある。利用手続きや運用の共通化も、宇宙利用の事業化を考えるうえで重要となる。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.chiyodacorp.com/jp/media/2026/post_20241061.html",
+              "name": "千代田化工建設（12月23日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-24.html#story-3",
+          "path": "times/2026-12-24.html",
+          "anchor": "story-3",
+          "date": "2026-12-24",
+          "edition": "daily",
+          "tag": "国内｜宇宙科学",
+          "title": "すばるの可視光観測を活用、初期宇宙のブラックホール候補352天体",
+          "fact": [
+            "東京大学などの共同研究チームは12月22日、すばる望遠鏡と電波観測のデータから、宇宙誕生後約8億〜16億年に位置する電波活動銀河核の候補を352天体抽出したと公表した。今後の分光観測などによる距離・性質の検証が必要だ。"
+          ],
+          "insight": [
+            "異なる観測データの照合は単一の装置では捉えにくい対象を調べる方法の一つ。観測装置の性能だけでなく、研究機関の連携とデータ解析技術にも目を向けたい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.s.u-tokyo.ac.jp/ja/press/11317/",
+              "name": "東京大学（12月22日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-24.html#story-4",
+          "path": "times/2026-12-24.html",
+          "anchor": "story-4",
+          "date": "2026-12-24",
+          "edition": "daily",
+          "tag": "海外｜宇宙輸送・軌道上補給",
+          "title": "Rocket Lab、液体酸素管理の実証衛星を打ち上げ",
+          "fact": [
+            "Rocket Labは12月23日、ElectronロケットでLOXSATの実験装置を搭載したPhoton衛星を高度450kmの低軌道に投入したと発表。NASAが支援する実験では、液体酸素の保存・移送などを約9か月かけて検証する。打ち上げ成功は軌道上での実証完了を示すものではない。"
+          ],
+          "insight": [
+            "将来の宇宙輸送では燃料の補給や保存が重要な技術課題となる。輸送・衛星製造・運用を一体で提供する事業者の役割にも注目したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/",
+              "name": "Rocket Lab（12月23日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-24.html#story-5",
+          "path": "times/2026-12-24.html",
+          "anchor": "story-5",
+          "date": "2026-12-24",
+          "edition": "daily",
+          "tag": "海外｜有人探査",
+          "title": "Artemis III、ロケット試験とOrion製造が進展",
+          "fact": [
+            "NASAは12月23日、SLSロケットの燃料充填試験準備とOrion宇宙船の組立状況を報告した。外装パネルとパラシュートの取り付けが進み、真空・音響試験などを予定する。Artemis IIIは地球低軌道での接近・ドッキング技術の検証を目指す有人飛行である。"
+          ],
+          "insight": [
+            "有人探査の成立には複数の宇宙機や地上設備の統合が欠かせない。製造、環境試験、飛行実績をそれぞれ分けて評価したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
+              "name": "NASA（12月23日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-24.html#story-6",
+          "path": "times/2026-12-24.html",
+          "anchor": "story-6",
+          "date": "2026-12-24",
+          "edition": "daily",
+          "tag": "海外｜気象衛星・宇宙輸送",
+          "title": "欧州気象衛星打ち上げ、2027年1月初旬に延期",
+          "fact": [
+            "Arianespaceは12月22日の地上設備の技術的事象を受け、Metop-SGB1を搭載するAriane 6の打ち上げを2027年1月初旬に延期する方針を示した。新たな具体的日付は未発表で、ロケットと衛星の状態は安定しているという。"
+          ],
+          "insight": [
+            "気象データの長期的な提供には、観測衛星の更新に加え、打ち上げサービスの信頼性が求められる。次回の打ち上げ結果を確認したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://newsroom.arianespace.com/flight-va272-launch-update-543452/",
+              "name": "Arianespace（12月22日付更新）"
+            }
+          ]
+        }
+      ]
+    },
+    "times/2026-12-25.html": {
+      "sha": "7cf65829a9c87690d41c170e70a9959d1ced1b49",
+      "entries": [
+        {
+          "key": "times/2026-12-25.html#story-1",
+          "path": "times/2026-12-25.html",
+          "anchor": "story-1",
+          "date": "2026-12-25",
+          "edition": "daily",
+          "tag": "国内｜宇宙輸送・政策",
+          "title": "九州の射場整備計画、官民設備投資380億円を目標に",
+          "fact": [
+            "内閣官房が12月22日付で示した九州地域の戦略産業クラスター計画では、2040年度までにロケット・射場分野で累計380億円の設備投資、28,400人の人材育成を目指す。種子島では年間8機以上の打ち上げに対応する施設を整備する方針で、稼働時期は2030年度を想定する。人材育成数は講座や実習などの参加者数を集計する目標であり、雇用創出数ではない。"
+          ],
+          "insight": [
+            "射場の処理能力と地域の製造・試験基盤を合わせて高める計画だ。設備整備と、運用・品質保証等を担う専門人材の育成がどのように進むかを追いたい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.cas.go.jp/jp/seisaku/chiikimirai/kankei_fukudaijin/dai10/sankou11.pdf",
+              "name": "内閣官房（12月22日付資料）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-25.html#story-2",
+          "path": "times/2026-12-25.html",
+          "anchor": "story-2",
+          "date": "2026-12-25",
+          "edition": "daily",
+          "tag": "国内｜衛星・電子部品",
+          "title": "アクセルスペース、宇宙用SSDの研究に運用知見を提供",
+          "fact": [
+            "アクセルスペースは12月24日、キオクシアが代表を務める宇宙戦略基金の記憶装置研究に協力機関として参加すると発表した。Space BDとともに想定用途や仕様、地上での試験方法に助言する。汎用SSDを宇宙で活用する研究であり、軌道上実証や製品化が完了したわけではない。"
+          ],
+          "insight": [
+            "地上で成熟した電子部品を宇宙に適用するには、衛星の使用環境やデータ処理要件を反映する必要がある。部品メーカーと宇宙機事業者の共同設計に注目したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://prtimes.com/main/html/rd/p/000000087.000066150.html",
+              "name": "アクセルスペース発表（12月24日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-25.html#story-3",
+          "path": "times/2026-12-25.html",
+          "anchor": "story-3",
+          "date": "2026-12-25",
+          "edition": "daily",
+          "tag": "国内｜地球観測・防災",
+          "title": "秋田の河川氾濫、衛星による浸水推定が翌朝の対応を支援",
+          "fact": [
+            "Synspectiveは12月18日、10月21日に秋田県の子吉川で発生した氾濫の観測・解析事例を公表した。同社は夜間に合成開口レーダー（SAR）衛星で緊急観測し、越水確認から約3時間半で浸水推定範囲を提供。翌朝の排水活動や調査に活用されたという。"
+          ],
+          "insight": [
+            "画像を得るだけでなく、迅速な解析と行政への情報提供までの一連の運用が、衛星データの実用性を高める。今回の時間は個別事例の実績として評価したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.synspective.com/jp/news/koyoshi_river_flood/",
+              "name": "Synspective（12月18日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-25.html#story-4",
+          "path": "times/2026-12-25.html",
+          "anchor": "story-4",
+          "date": "2026-12-25",
+          "edition": "daily",
+          "tag": "国内｜宇宙科学",
+          "title": "あらせ観測データ、電子の急加速を説明する理論を支持",
+          "fact": [
+            "京都大学などの研究チームは12月24日、探査衛星「あらせ」の電磁波・電子・磁場の観測を分析した成果を紹介した。強い電磁波が電子を急速に加速するための理論条件が宇宙空間で成立していたことを示した。論文のオンライン公開は11月30日だった。"
+          ],
+          "insight": [
+            "放射線帯の高エネルギー電子の挙動を理解することは宇宙環境の予測に関わる。基礎研究の成果が将来の予測モデルや衛星運用にどう接続するかが次の関心となる。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24-4",
+              "name": "京都大学（12月24日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-25.html#story-5",
+          "path": "times/2026-12-25.html",
+          "anchor": "story-5",
+          "date": "2026-12-25",
+          "edition": "daily",
+          "tag": "海外｜有人宇宙",
+          "title": "ISS冷却系の修理、追加の船外活動が必要に",
+          "fact": [
+            "NASAは米国時間12月24日、ISSの冷却ポンプ交換に向けた最初の船外活動の終了を報告した。6時間20分の作業で流体接続部4か所のうち2か所を取り外したが、固着した部品への対応が必要となり、交換は未完了。次回作業に向け地上チームが手順を検討している。"
+          ],
+          "insight": [
+            "長期運用を続ける有人施設では交換可能な設計や予備機器だけでなく、異常時の作業計画を柔軟に変更できる運用体制も重要だ。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+              "name": "NASA（12月24日・米国時間）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-25.html#story-6",
+          "path": "times/2026-12-25.html",
+          "anchor": "story-6",
+          "date": "2026-12-25",
+          "edition": "daily",
+          "tag": "海外｜宇宙政策",
+          "title": "米NASA授権法案に2032年までのISS支援延長",
+          "fact": [
+            "米上院は12月18日、NASA授権法案H.R.7273を可決した。2027会計年度に約260億ドルを授権し、NASAによるISS運用支援を2032年9月末まで延ばす内容などを含む。JETROの24日報告によれば、22日に大統領へ送付された。署名・成立と実際の歳出は別途確認が必要だ。"
+          ],
+          "insight": [
+            "ISSと商業宇宙ステーションの稼働時期をどうつなぐかは、低軌道の利用者やサービス事業者にも関わる。法案の成立と具体的な事業調達を追いたい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.commerce.senate.gov/press/dem/release/nasa-authorization-act-passes-senate-goes-to-presidents-desk/",
+              "name": "米上院商務・科学・運輸委員会（12月18日）"
+            },
+            {
+              "url": "https://www.jetro.go.jp/biznews/2026/12/6e90888046207caf.html",
+              "name": "JETRO（12月24日）"
+            }
+          ]
+        }
+      ]
+    },
+    "times/2026-12-28.html": {
+      "sha": "65d5ad24b3185d09a299c13e67edc3457f3302ef",
+      "entries": [
+        {
+          "key": "times/2026-12-28.html#story-1",
+          "path": "times/2026-12-28.html",
+          "anchor": "story-1",
+          "date": "2026-12-28",
+          "edition": "daily",
+          "tag": "国内｜宇宙政策・調達",
+          "title": "宇宙戦略基金の一括計上と政府の打上げまとめ調達へ",
+          "fact": [
+            "政府は12月25日、2027年度予算政府案と改訂宇宙基本計画工程表を示した。宇宙戦略基金の初年度予算案は84.8億円、2027〜31年度の国庫債務負担行為限度額は1,000億円。政府衛星などの複数年度分の打上げ役務をまとめて調達する新規事業には129.9億円を計上する。工程表は2030年代前半に年間30件程度、中長期的に年間50件程度の打上げ能力を目指す。予算成立・具体的な契約は別の段階である。"
+          ],
+          "insight": [
+            "研究開発への支援に加え、サービスの購入を通じた需要の形成が重視されている。企業の設備投資や人材育成を計画しやすくするには、具体的な調達時期や継続性が重要になる。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/05.pdf#page=20",
+              "name": "財務省（12月25日予算政府案）"
+            },
+            {
+              "url": "https://www8.cao.go.jp/space/plan/plan2/kaitei_fy07/081225_gaiyou.pdf",
+              "name": "内閣府（12月25日改訂工程表）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-28.html#story-2",
+          "path": "times/2026-12-28.html",
+          "anchor": "story-2",
+          "date": "2026-12-28",
+          "edition": "daily",
+          "tag": "国内｜衛星開発・製造",
+          "title": "衛星のデジタル開発・製造を支援、基金で4課題を採択",
+          "fact": [
+            "JAXAは12月25日、衛星開発・製造プロセスのデジタル化に関する宇宙戦略基金第三期の採択結果を公表した。代表機関はINDUSTRIAL-X、アークエッジ・スペース、NEC、三菱電機の4社。開発データの連携基盤や共通プラットフォームを用いた衛星開発などを対象とする。詳細は契約締結・交付決定後に公表される予定で、技術実証はこれからとなる。"
+          ],
+          "insight": [
+            "衛星開発の反復性を高めるには、設計変更の管理や製造・検査データの連携が重要だ。システム開発と製造現場の知見を結び付けられる人材にも注目したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://fund.jaxa.jp/jigyou/",
+              "name": "JAXA・採択事業一覧（12月25日）"
+            },
+            {
+              "url": "https://fund.jaxa.jp/topics/4782/",
+              "name": "採択結果のお知らせ"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-28.html#story-3",
+          "path": "times/2026-12-28.html",
+          "anchor": "story-3",
+          "date": "2026-12-28",
+          "edition": "daily",
+          "tag": "国内｜射場・宇宙輸送",
+          "title": "北海道の射場基盤開発、配管のロボット接続を試験",
+          "fact": [
+            "SPACE COTANは12月25日、北海道スペースポートに関する基金事業の進捗を公表。10月30日の試験では、重量のある模擬配管をロボットで保持・移動し、人が締結する手順を確認した。実験は常温の模擬配管で実施しており、実際の極低温条件での試験ではない。年度末の段階審査に向け検証を進める。"
+          ],
+          "insight": [
+            "打上げの高頻度化には射場作業の効率化と安全性の両立が不可欠である。遠隔操作や人とロボットが協働する工程が、射場の運用能力改善につながるかを見たい。"
+          ],
+          "sources": [
+            {
+              "url": "https://prtimes.com/main/html/rd/p/000000181.000078016.html",
+              "name": "SPACE COTAN発表（12月25日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-28.html#story-4",
+          "path": "times/2026-12-28.html",
+          "anchor": "story-4",
+          "date": "2026-12-28",
+          "edition": "daily",
+          "tag": "国内｜惑星探査",
+          "title": "MMX搭載のレーザー高度計、宇宙空間で正常動作を確認",
+          "fact": [
+            "NECは12月25日、JAXAの火星衛星探査計画MMXに搭載したレーザー高度計の初期動作確認が完了したと公表した。12月21日のチェックで正常動作を確認。レーザー照射から反射光の受信までの時間を利用して距離を測り、将来はフォボスの地形調査や着陸地点の検討に使う。"
+          ],
+          "insight": [
+            "精密計測機器は科学観測だけでなく、探査機が安全に目的を達成するための情報も提供する。初期動作確認と実際の探査成果は分けて評価したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://prtimes.com/main/html/rd/p/000001527.000078149.html",
+              "name": "NEC発表（12月25日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-28.html#story-5",
+          "path": "times/2026-12-28.html",
+          "anchor": "story-5",
+          "date": "2026-12-28",
+          "edition": "daily",
+          "tag": "海外｜宇宙輸送",
+          "title": "Rocket Lab、年内26ミッションの成功を報告",
+          "fact": [
+            "Rocket Labはニュージーランド時間12月28日（日本時間27日）に年内最後のElectronを打ち上げ、高度470kmの低軌道へ地球観測衛星を投入した。2026年のElectronとHASTEを合わせた26回のミッションはすべて成功したと同社は報告する。HASTEの弾道飛行も含む実績であり、軌道打上げ回数とは区別が必要だ。"
+          ],
+          "insight": [
+            "打上げ頻度に加え、継続顧客を獲得し再現性のあるサービスを提供できることが輸送事業の競争力となる。受注残と実際の運用実績を併せて見ていきたい。"
+          ],
+          "sources": [
+            {
+              "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/",
+              "name": "Rocket Lab（12月28日・NZ現地日）"
+            },
+            {
+              "url": "https://rocketlabcorp.com/missions/launches/the-fast-and-the-curious/",
+              "name": "ミッション詳細"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-28.html#story-6",
+          "path": "times/2026-12-28.html",
+          "anchor": "story-6",
+          "date": "2026-12-28",
+          "edition": "daily",
+          "tag": "海外｜有人宇宙・運用",
+          "title": "ISS冷却ポンプ交換が前進、流体配管の接続は今後",
+          "fact": [
+            "NASAは米国時間12月27日、冷却系の修理に関する2回目の船外活動を終えたと報告した。前回取り外せなかった部品に対応し、故障した装置を撤去して予備ポンプを固定、電気接続も実施。モーターの短時間動作試験には成功したが、流体配管の接続が残っている。追加の船外活動が予定されている。"
+          ],
+          "insight": [
+            "想定外の固着などに対応するには設計だけでなく、地上技術者と宇宙飛行士が再計画する能力が重要だ。商業宇宙ステーションでも長期保守を支える体制に目を向けたい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+              "name": "NASA（12月27日・米国時間）"
+            }
+          ]
+        }
+      ]
+    },
+    "times/2026-12-29.html": {
+      "sha": "f6476a148d3764ce4386cb51471a9655a0b7e33c",
+      "entries": [
+        {
+          "key": "times/2026-12-29.html#story-1",
+          "path": "times/2026-12-29.html",
+          "anchor": "story-1",
+          "date": "2026-12-29",
+          "edition": "daily",
+          "tag": "国内｜衛星データ・事業ガバナンス",
+          "title": "天地人、不正アクセスの続報を公表",
+          "fact": [
+            "天地人は12月28日、衛星画像による漏水リスク評価に関連して預かったデータの一部に個人情報が含まれていたと発表した。外部による取得や不正使用は確認していないが、閲覧・取得の可能性を否定できず調査を継続している。福島市は同日、漏えいの可能性のある情報が最大延べ129,055件に上ると公表した。これは流出が確認された件数ではなく、水道料金の口座振替情報は対象外としている。"
+          ],
+          "insight": [
+            "衛星データの活用は、利用企業や自治体が持つ情報との組み合わせによって価値を生む。サービスの信頼性には、技術的な性能だけでなく、必要な情報だけを扱う仕組みや委託先との管理体制も欠かせない。"
+          ],
+          "sources": [
+            {
+              "url": "https://tenchijin.co.jp/ja/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/",
+              "name": "天地人（12月28日・第二報）"
+            },
+            {
+              "url": "https://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html",
+              "name": "福島市（12月28日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-29.html#story-2",
+          "path": "times/2026-12-29.html",
+          "anchor": "story-2",
+          "date": "2026-12-29",
+          "edition": "daily",
+          "tag": "国内｜防災・航空宇宙技術",
+          "title": "JAXA主導の防災実証で、ドローンの運航情報を共有",
+          "fact": [
+            "テラドローンは12月28日、11月28日の兵庫県の防災訓練で行った実証を報告した。JAXAが主導するD-NETを基盤とした運航安全管理の研究で、ドローンの位置・飛行計画を災害対策本部などと共有した。有人機と無人機の安全な運用を目指す航空分野の実証であり、衛星通信の実証ではない。"
+          ],
+          "insight": [
+            "災害対応の情報基盤は異なる組織や機体が共通の状況認識を持つことで効果を発揮する。宇宙から得られる災害情報を現場につなげる仕組みを検討する上でも、組織間の情報連携や手順の整備は重要だ。"
+          ],
+          "sources": [
+            {
+              "url": "https://terra-drone.net/30899",
+              "name": "テラドローン（12月28日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-29.html#story-3",
+          "path": "times/2026-12-29.html",
+          "anchor": "story-3",
+          "date": "2026-12-29",
+          "edition": "daily",
+          "tag": "国内｜産業連携",
+          "title": "JAXAが支援先6社の事業交流を報告",
+          "fact": [
+            "JAXA新事業促進部は12月25日、11月30日に開催したスタートアップ向けピッチ・交流イベントの結果を公表した。支援先6社と連携団体のクロスユーが登壇し、161名が来場した。企業と投資家などの商談につながる接点が生まれたと報告しているが、契約や投資の成立を示すものではない。"
+          ],
+          "insight": [
+            "技術開発を事業に結び付けるには、顧客との接点と事業開発の機会が必要となる。公的な創業支援を評価する際には、交流の先で実際の協業や契約が生まれるかも注視したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://prtimes.com/main/html/rd/p/000000081.000043170.html",
+              "name": "JAXA新事業促進部（12月25日公表）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-29.html#story-4",
+          "path": "times/2026-12-29.html",
+          "anchor": "story-4",
+          "date": "2026-12-29",
+          "edition": "daily",
+          "tag": "海外｜地球観測・衛星製造",
+          "title": "イタリアのIRIDE、レーダー衛星6機を軌道へ",
+          "fact": [
+            "ESAは12月28日、Vega-CがイタリアのIRIDE向けSAR衛星6機を約550kmの軌道に投入したと発表した。IRIDE全体で軌道上45機となる。新たな衛星は合成開口レーダー（SAR）により、夜間や雲のある環境でも地表を観測できる。Thales Alenia Spaceは共通のNIMBUS基盤を使ってSAR衛星12機と光学衛星1機を開発する計画である。"
+          ],
+          "insight": [
+            "地球観測衛星の反復製造と、取得データを公共サービスに届ける地上基盤は一体で整える必要がある。国内の衛星事業でも、観測頻度とデータを利用者へ提供する能力の双方を見たい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+              "name": "ESA（12月28日）"
+            },
+            {
+              "url": "https://www.thalesaleniaspace.com/en/press-releases/first-6-iride-radar-satellites-built-thales-alenia-space-successfully-launched",
+              "name": "Thales Alenia Space（12月28日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-29.html#story-5",
+          "path": "times/2026-12-29.html",
+          "anchor": "story-5",
+          "date": "2026-12-29",
+          "edition": "daily",
+          "tag": "海外｜有人探査・輸送",
+          "title": "Artemis III、SLSの部分構成を射点へ搬出",
+          "fact": [
+            "NASAは米国時間12月28日、Artemis III用SLSのコア段と固体ブースターを組み合わせた機体の射点への移動を開始したと公表した。上段とOrion宇宙船は含まれず、地上設備に接続した後に推進剤の充填試験を行う予定だ。Artemis IIIは地球低軌道で民間の月着陸システムとの接近・結合などを検証するミッションとして計画されている。"
+          ],
+          "insight": [
+            "探査の達成にはロケット単体の開発に加え、射場や複数の宇宙機の統合検証が欠かせない。今回の搬出に続く充填試験の結果にも注目したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+              "name": "NASA（12月28日・米国時間）"
+            }
+          ]
+        }
+      ]
+    },
+    "times/weekly-2026-12-25.html": {
+      "sha": "79bf5e0f1bf30fb7c3639f65b2965571aef25d60",
+      "entries": [
+        {
+          "key": "times/weekly-2026-12-25.html#story-1",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-1",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "国内｜軌道上サービス・資本提携｜12月23日",
+          "title": "三菱電機、商業宇宙ステーション事業へ出資",
+          "fact": [
+            "三菱電機は米Starlab Spaceに出資したと発表した。ISS退役後の民間宇宙ステーション向けに、補給機の開発・製造で蓄積してきた技術を生かした物資輸送や関連サービスへの参画を目指す。"
+          ],
+          "insight": [
+            "政府主導の宇宙開発で培った技術が、民間向けサービスへ展開される動きだ。出資は商業運用の開始ではない。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/1223_ds/",
+              "name": "三菱電機"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-2",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-2",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "国内｜地球観測・衛星データ｜12月21日",
+          "title": "スカパーJSAT、独自の地球観測衛星網構築へ",
+          "fact": [
+            "スカパーJSATは、グループが保有する地球観測衛星JSAT Penguin-1の製造完了を確認する出荷前検査を終えた。衛星はPlanetから調達し、今後は複数機を組み合わせた観測体制を構築する計画だ。"
+          ],
+          "insight": [
+            "通信に強みを持つ企業が地球観測にも事業を広げる。撮像から解析・利用までの仕組みづくりが次の論点となる。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.skyperfectjsat.space/jp/news/20261221",
+              "name": "スカパーJSAT"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-3",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-3",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "国内｜政策・産業基盤｜12月18日",
+          "title": "政府、新たな国家安全保障戦略を決定",
+          "fact": [
+            "政府は国家安全保障戦略などの新たな基本方針を決定した。技術力や人材基盤の強化も国家戦略の論点に位置づけられている。"
+          ],
+          "insight": [
+            "宇宙産業に関わる具体的な施策、調達や人材育成への展開を追う必要がある。個別予算や契約の確定とは区別したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.kantei.go.jp/jp/tyokan/105/20261218danwa.html",
+              "name": "首相官邸・官房長官談話"
+            },
+            {
+              "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/index.html",
+              "name": "内閣官房・戦略資料"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-4",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-4",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "国内｜月面開発・通信｜12月18日",
+          "title": "KDDI、月と地球をつなぐ通信インフラの開発へ",
+          "fact": [
+            "JAXAの宇宙戦略基金は、KDDIを代表とする月・地球間の通信を担う地上局の研究開発課題を採択した。"
+          ],
+          "insight": [
+            "地上通信で蓄積された技術が月面活動のインフラにもつながる可能性がある。採択の段階で、地球局の稼働や通信サービス提供は未確認だ。"
+          ],
+          "sources": [
+            {
+              "url": "https://fund.jaxa.jp/selectedcompany/theme189/",
+              "name": "宇宙戦略基金"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-5",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-5",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "国内｜月探査・科学研究｜12月21日",
+          "title": "SLIMの科学観測成果、国際学術誌へ",
+          "fact": [
+            "JAXAなどは小型月着陸実証機SLIMの観測をもとにした研究論文が12月18日にScienceとScience Advancesに掲載されたと発表した。岩石観測から月の地質に関する知見を得た。"
+          ],
+          "insight": [
+            "着陸技術と観測機器、地質科学を連携させた研究成果だ。探査ミッションは飛行実績だけでなく、科学的な価値によっても評価される。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.jaxa.jp/press/2026/12/20261221-1_j.html",
+              "name": "JAXA・共同研究機関"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-6",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-6",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "国内｜軌道上実証・事業運営｜12月18日",
+          "title": "Pale Blueとアクセルスペース、軌道上実証契約を合意解約",
+          "fact": [
+            "Pale Blueはアクセルスペースとの軌道上実証サービス契約を双方合意で解約したと発表した。"
+          ],
+          "insight": [
+            "個別機器だけでなく、衛星システム全体の統合や工程・契約管理が実証を支える。各社の他案件への影響や人員計画は今回の発表からは判断できない。"
+          ],
+          "sources": [
+            {
+              "url": "https://pale-blue.co.jp/jpn_news/1536/",
+              "name": "Pale Blue"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-7",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-7",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "国内｜宇宙環境利用・軌道上製造｜12月18日",
+          "title": "宇宙戦略基金、低軌道利用分野の4課題を採択",
+          "fact": [
+            "日本低軌道社中の利用支援基盤、有人宇宙システムの素材製造、BEAM Technologiesの半導体結晶成長、センノ・セラピューティクスの立体組織製造に関する研究開発が採択された。"
+          ],
+          "insight": [
+            "低軌道を研究や製造の場として活用するための基盤と、利用者側の技術が並行して開発される。4件は同系統の採択を1本にまとめたもので、商用化の実績ではない。"
+          ],
+          "sources": [
+            {
+              "url": "https://fund.jaxa.jp/selectedcompany/theme185/",
+              "name": "日本低軌道社中"
+            },
+            {
+              "url": "https://fund.jaxa.jp/selectedcompany/theme186/",
+              "name": "有人宇宙システム"
+            },
+            {
+              "url": "https://fund.jaxa.jp/selectedcompany/theme187/",
+              "name": "BEAM Technologies"
+            },
+            {
+              "url": "https://fund.jaxa.jp/selectedcompany/theme188/",
+              "name": "センノ・セラピューティクス"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-8",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-8",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "国内｜衛星部品・半導体｜12月24日",
+          "title": "アクセルスペース、宇宙環境対応SSDの研究に参画",
+          "fact": [
+            "アクセルスペースはキオクシアが代表を務める宇宙戦略基金のSSD研究開発に協力機関として参加する。放射線や温度変化への対策などを研究し、軌道上でのデータ保存・処理への応用を目指す。"
+          ],
+          "insight": [
+            "地上で使われる電子部品を宇宙用途へ展開するには、部品メーカーと衛星事業者が使用条件や試験方法をすり合わせることが重要だ。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.axelspace.com/ja/news/spacestrategyfund_kioxia/",
+              "name": "アクセルスペース"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-9",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-9",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "国内｜精密機器・量子技術｜12月22日",
+          "title": "島津製作所・古河電工など、宇宙向け光格子時計の開発へ",
+          "fact": [
+            "島津製作所を代表に、東京大学・理化学研究所・浜松ホトニクス・古河電気工業が参加する小型で長寿命の光格子時計の研究開発が宇宙戦略基金に採択された。"
+          ],
+          "insight": [
+            "時刻計測、光学、半導体レーザーの専門性が宇宙用途に接続する。開発目標を達成したという発表ではない。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.furukawaelectric.com/release/2026/kenkai_20261222.html",
+              "name": "古河電気工業"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-10",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-10",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "国内｜産業振興・スタートアップ｜12月22日",
+          "title": "東京都、宇宙関連の開発支援対象7事業を決定",
+          "fact": [
+            "東京都などは宇宙製品の開発助成で7件の支援先を決定した。測位や通信機器、月面建設向け装置、ロケット用電池、衛星画像の活用などが対象となる。"
+          ],
+          "insight": [
+            "中小企業や新興企業が宇宙関連市場へ参入する際の接点が広がる。助成された事業が今後どの段階に進むかを見ていきたい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.my.metro.tokyo.lg.jp/w/000-20261221-288355159",
+              "name": "東京都"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-11",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-11",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "海外｜宇宙輸送・再使用技術｜12月22日",
+          "title": "SpaceX、Starshipの上下両段を回収したと発表",
+          "fact": [
+            "SpaceXの公式ミッション報告によると、第16回試験飛行ではブースターと上段機体の双方が回収された。同社による回収の報告であり、再飛行や運用上の経済性の実績とは別の段階だ。"
+          ],
+          "insight": [
+            "再使用型宇宙輸送が成立するには、回収後の点検・整備、再飛行、頻度、コストについても検証が必要になる。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.spacex.com/launches/starship-flight-16/",
+              "name": "SpaceX Flight 16"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-12",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-12",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "海外｜軌道上補給・宇宙輸送｜12月23日",
+          "title": "Rocket Lab、極低温推進剤の軌道上実証ミッションを投入",
+          "fact": [
+            "Rocket LabはEta SpaceとNASAのLOXSATの打上げと宇宙機展開を報告した。液体酸素を微小重力で扱う技術の検証に向け、宇宙機の初期運用に進む。"
+          ],
+          "insight": [
+            "軌道上補給が実現するには、推進剤の管理技術が欠かせない。今回は実証機の投入であり、実証結果は今後の観測対象だ。"
+          ],
+          "sources": [
+            {
+              "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/",
+              "name": "Rocket Lab"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-13",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-13",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "海外｜宇宙輸送・地上設備｜12月22日",
+          "title": "Ariane 6、VA272の打上げを年明けへ延期",
+          "fact": [
+            "Arianespaceは地上支援設備に関する技術的な問題を受け、VA272の打上げを2027年1月初旬に変更すると発表した。"
+          ],
+          "insight": [
+            "宇宙輸送の供給能力はロケット本体の製造だけでは決まらない。地上設備の可用性、運用体制、工程管理も重要な要素になる。"
+          ],
+          "sources": [
+            {
+              "url": "https://newsroom.arianespace.com/flight-va272-launch-update-543452/",
+              "name": "Arianespace"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-14",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-14",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "海外｜衛星測位・通信基盤｜12月21日",
+          "title": "ESA、次世代Galileoの信号生成装置開発が進展",
+          "fact": [
+            "ESAは次世代Galileoに搭載する信号生成装置の開発状況を紹介した。軌道上で装置の信号生成機能を更新できる設計となり、将来の利用ニーズへの適応を目指す。"
+          ],
+          "insight": [
+            "衛星測位は位置だけでなく時刻情報を供給する基盤でもある。装置の開発や試験と、サービス提供開始は区別して捉えたい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+              "name": "ESA"
+            }
+          ]
+        },
+        {
+          "key": "times/weekly-2026-12-25.html#story-15",
+          "path": "times/weekly-2026-12-25.html",
+          "anchor": "story-15",
+          "date": "2026-12-25",
+          "edition": "weekly",
+          "tag": "海外｜科学観測・光学技術｜12月22日",
+          "title": "NASA、Roman宇宙望遠鏡の恒星光抑制技術で目標達成",
+          "fact": [
+            "NASAはRoman宇宙望遠鏡のコロナグラフが、恒星光の強度を1,000万分の1未満に抑えたと報告した。望遠鏡の初期運用中に得られた成果で、太陽系外惑星の直接観測に向けた技術実証だ。"
+          ],
+          "insight": [
+            "高精度光学機器と制御ソフトウェア、試験・運用の連携によって実現する成果だ。惑星の発見や観測成果とは区別する。"
+          ],
+          "sources": [
+            {
+              "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+              "name": "NASA"
+            },
+            {
+              "url": "https://www.jpl.nasa.gov/news/nasas-roman-coronagraph-achieves-key-goal/",
+              "name": "NASA JPL"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "occurrences": {
+    "times/2026-12-21.html#story-1": "2026-12-21-story-1",
+    "times/2026-12-21.html#story-2": "2026-12-21-story-2",
+    "times/2026-12-21.html#story-3": "2026-12-21-story-3",
+    "times/2026-12-21.html#story-4": "2026-12-21-story-4",
+    "times/2026-12-22.html#story-1": "2026-12-22-story-1",
+    "times/2026-12-22.html#story-2": "2026-12-22-story-2",
+    "times/2026-12-22.html#story-3": "2026-12-22-story-3",
+    "times/2026-12-22.html#story-4": "2026-12-22-story-4",
+    "times/2026-12-23.html#story-1": "2026-12-23-story-1",
+    "times/2026-12-23.html#story-2": "2026-12-23-story-2",
+    "times/2026-12-23.html#story-3": "2026-12-23-story-3",
+    "times/2026-12-23.html#story-4": "2026-12-23-story-4",
+    "times/2026-12-23.html#story-5": "2026-12-23-story-5",
+    "times/2026-12-24.html#story-1": "2026-12-24-story-1",
+    "times/2026-12-24.html#story-2": "2026-12-24-story-2",
+    "times/2026-12-24.html#story-3": "2026-12-24-story-3",
+    "times/2026-12-24.html#story-4": "2026-12-24-story-4",
+    "times/2026-12-24.html#story-5": "2026-12-24-story-5",
+    "times/2026-12-24.html#story-6": "2026-12-24-story-6",
+    "times/2026-12-25.html#story-1": "2026-12-25-story-1",
+    "times/2026-12-25.html#story-2": "2026-12-25-story-2",
+    "times/2026-12-25.html#story-3": "2026-12-25-story-3",
+    "times/2026-12-25.html#story-4": "2026-12-25-story-4",
+    "times/2026-12-25.html#story-5": "2026-12-25-story-5",
+    "times/2026-12-25.html#story-6": "2026-12-25-story-6",
+    "times/weekly-2026-12-25.html#story-1": "2026-12-24-story-1",
+    "times/weekly-2026-12-25.html#story-2": "2026-12-22-story-1",
+    "times/weekly-2026-12-25.html#story-3": "weekly-2026-12-25-story-3",
+    "times/weekly-2026-12-25.html#story-4": "2026-12-21-story-1",
+    "times/weekly-2026-12-25.html#story-5": "2026-12-22-story-3",
+    "times/weekly-2026-12-25.html#story-6": "2026-12-21-story-2",
+    "times/weekly-2026-12-25.html#story-7": "2026-12-21-story-1",
+    "times/weekly-2026-12-25.html#story-8": "2026-12-25-story-2",
+    "times/weekly-2026-12-25.html#story-9": "2026-12-23-story-3",
+    "times/weekly-2026-12-25.html#story-10": "weekly-2026-12-25-story-10",
+    "times/weekly-2026-12-25.html#story-11": "weekly-2026-12-25-story-11",
+    "times/weekly-2026-12-25.html#story-12": "2026-12-24-story-4",
+    "times/weekly-2026-12-25.html#story-13": "2026-12-24-story-6",
+    "times/weekly-2026-12-25.html#story-14": "2026-12-22-story-4",
+    "times/weekly-2026-12-25.html#story-15": "weekly-2026-12-25-story-15",
+    "times/2026-12-28.html#story-1": "2026-12-28-story-1",
+    "times/2026-12-28.html#story-2": "2026-12-28-story-2",
+    "times/2026-12-28.html#story-3": "2026-12-28-story-3",
+    "times/2026-12-28.html#story-4": "2026-12-28-story-4",
+    "times/2026-12-28.html#story-5": "2026-12-28-story-5",
+    "times/2026-12-28.html#story-6": "2026-12-28-story-6",
+    "times/2026-12-29.html#story-1": "2026-12-29-story-1",
+    "times/2026-12-29.html#story-2": "2026-12-29-story-2",
+    "times/2026-12-29.html#story-3": "2026-12-29-story-3",
+    "times/2026-12-29.html#story-4": "2026-12-29-story-4",
+    "times/2026-12-29.html#story-5": "2026-12-29-story-5"
+  },
+  "indexable": [
+    "/times/companies/",
+    "/times/companies/axelspace/",
+    "/times/companies/cabinet-secretariat/",
+    "/times/companies/chiyoda/",
+    "/times/companies/esa/",
+    "/times/companies/jamss/",
+    "/times/companies/jaxa/",
+    "/times/companies/kioxia/",
+    "/times/companies/nasa/",
+    "/times/companies/rocket-lab/",
+    "/times/news/",
+    "/times/news/2026-12-21-story-1/",
+    "/times/news/2026-12-21-story-2/",
+    "/times/news/2026-12-21-story-3/",
+    "/times/news/2026-12-21-story-4/",
+    "/times/news/2026-12-22-story-1/",
+    "/times/news/2026-12-22-story-2/",
+    "/times/news/2026-12-22-story-3/",
+    "/times/news/2026-12-22-story-4/",
+    "/times/news/2026-12-23-story-1/",
+    "/times/news/2026-12-23-story-2/",
+    "/times/news/2026-12-23-story-3/",
+    "/times/news/2026-12-23-story-4/",
+    "/times/news/2026-12-23-story-5/",
+    "/times/news/2026-12-24-story-1/",
+    "/times/news/2026-12-24-story-2/",
+    "/times/news/2026-12-24-story-3/",
+    "/times/news/2026-12-24-story-4/",
+    "/times/news/2026-12-24-story-5/",
+    "/times/news/2026-12-24-story-6/",
+    "/times/news/2026-12-25-story-1/",
+    "/times/news/2026-12-25-story-2/",
+    "/times/news/2026-12-25-story-3/",
+    "/times/news/2026-12-25-story-4/",
+    "/times/news/2026-12-25-story-5/",
+    "/times/news/2026-12-25-story-6/",
+    "/times/news/2026-12-28-story-1/",
+    "/times/news/2026-12-28-story-2/",
+    "/times/news/2026-12-28-story-3/",
+    "/times/news/2026-12-28-story-4/",
+    "/times/news/2026-12-28-story-5/",
+    "/times/news/2026-12-28-story-6/",
+    "/times/news/2026-12-29-story-1/",
+    "/times/news/2026-12-29-story-2/",
+    "/times/news/2026-12-29-story-3/",
+    "/times/news/2026-12-29-story-4/",
+    "/times/news/2026-12-29-story-5/",
+    "/times/news/weekly-2026-12-25-story-10/",
+    "/times/news/weekly-2026-12-25-story-11/",
+    "/times/news/weekly-2026-12-25-story-15/",
+    "/times/news/weekly-2026-12-25-story-3/",
+    "/times/topics/",
+    "/times/topics/business/",
+    "/times/topics/exploration/",
+    "/times/topics/launch/",
+    "/times/topics/policy/",
+    "/times/topics/satellites/",
+    "/times/topics/technology/"
+  ],
+  "fileHashes": {
+    "times/news/2026-12-29-story-5/index.html": "497a34c46e75e78c:5088",
+    "times/news/2026-12-29-story-4/index.html": "1b491e5d449bb631:5478",
+    "times/news/2026-12-29-story-3/index.html": "1b4a85398ae35681:4958",
+    "times/news/2026-12-29-story-2/index.html": "cae92e638a96378b:5028",
+    "times/news/2026-12-29-story-1/index.html": "497b810000a3e92c:5335",
+    "times/news/2026-12-28-story-6/index.html": "2299fe6a97be14ea:5088",
+    "times/news/2026-12-28-story-5/index.html": "c3d3aff6b6822b5e:5264",
+    "times/news/2026-12-28-story-4/index.html": "c5bdca4a828dcffa:4997",
+    "times/news/2026-12-28-story-3/index.html": "1b0be68a3db4596e:5064",
+    "times/news/2026-12-28-story-2/index.html": "8ccd3aec040d485c:5233",
+    "times/news/2026-12-28-story-1/index.html": "18c998f3b2e55fbb:5365",
+    "times/news/weekly-2026-12-25-story-15/index.html": "70f6fedce11a3ae0:5031",
+    "times/news/weekly-2026-12-25-story-11/index.html": "2dd4b39acdf7a56a:4840",
+    "times/news/weekly-2026-12-25-story-10/index.html": "33821b12d8a8cd8a:4816",
+    "times/news/weekly-2026-12-25-story-3/index.html": "e1b333d345b3c707:4918",
+    "times/news/2026-12-25-story-6/index.html": "804bb2db6e87f54f:5307",
+    "times/news/2026-12-25-story-5/index.html": "7a40c32bc37fde8f:5019",
+    "times/news/2026-12-25-story-4/index.html": "bd3d8ed9cb90150d:4912",
+    "times/news/2026-12-25-story-3/index.html": "a3849bbf42039837:4950",
+    "times/news/2026-12-25-story-2/index.html": "c9a9e2ae7e49697a:5332",
+    "times/news/2026-12-25-story-1/index.html": "e619acd104f6c1b1:5178",
+    "times/news/2026-12-24-story-6/index.html": "10e45dc684ef206e:5092",
+    "times/news/2026-12-24-story-5/index.html": "716a3e8ad708f622:5111",
+    "times/news/2026-12-24-story-4/index.html": "cd7ea6d31483b443:5362",
+    "times/news/2026-12-24-story-3/index.html": "4a714e0838680b78:4900",
+    "times/news/2026-12-24-story-2/index.html": "75b6a4dfb4d1e58f:5011",
+    "times/news/2026-12-24-story-1/index.html": "73b2fc1afb6d904e:5163",
+    "times/news/2026-12-23-story-5/index.html": "40c1ef0916268925:4967",
+    "times/news/2026-12-23-story-4/index.html": "37ba9f054fcdb5f1:5165",
+    "times/news/2026-12-23-story-3/index.html": "d71ce0999fd900c1:5242",
+    "times/news/2026-12-23-story-2/index.html": "eb0ee5939427b85b:4885",
+    "times/news/2026-12-23-story-1/index.html": "563d4bbca1906dd8:4952",
+    "times/news/2026-12-22-story-4/index.html": "8302c778be43cbf8:5077",
+    "times/news/2026-12-22-story-3/index.html": "437852d86449b894:5257",
+    "times/news/2026-12-22-story-2/index.html": "26fd748e55e9f292:4999",
+    "times/news/2026-12-22-story-1/index.html": "527c37b302878867:5040",
+    "times/news/2026-12-21-story-4/index.html": "e8ca699bb7bf7aeb:4938",
+    "times/news/2026-12-21-story-3/index.html": "4e90897cc85e52a0:5130",
+    "times/news/2026-12-21-story-2/index.html": "f885731ddcd91bb9:5245",
+    "times/news/2026-12-21-story-1/index.html": "f9be31737845e19f:6290",
+    "times/news/index.html": "96246848a512d748:16323",
+    "times/topics/launch/index.html": "8adc94914ecf5fb5:7042",
+    "times/topics/satellites/index.html": "dc800aad86344c11:8319",
+    "times/topics/business/index.html": "c062948dc8729871:8984",
+    "times/topics/policy/index.html": "308c20249286ae28:6049",
+    "times/topics/exploration/index.html": "e8534ca942d5bd2d:7100",
+    "times/topics/technology/index.html": "a092723a25647b4a:7760",
+    "times/topics/talent/index.html": "577c674b6133235b:3892",
+    "times/topics/index.html": "3096b4fcf65fadb8:3875",
+    "times/companies/mitsubishi-electric/index.html": "fa1174d403e1c850:3980",
+    "times/companies/starlab-space/index.html": "85b06b404f01e6dc:4022",
+    "times/companies/skyperfect-jsat/index.html": "8806458e117f7aa6:3962",
+    "times/companies/pale-blue/index.html": "2c001407ed32b267:3971",
+    "times/companies/axelspace/index.html": "295796a19f7a7b65:4248",
+    "times/companies/kickspace/index.html": "dbe8dc0825a5d93c:4014",
+    "times/companies/kioxia/index.html": "4c3eff70f3980328:4219",
+    "times/companies/astroscale/index.html": "7fd5e02271ef9492:3977",
+    "times/companies/shimadzu/index.html": "280121d3d6094aaf:3935",
+    "times/companies/furukawa-electric/index.html": "cdf8ead972872d31:3959",
+    "times/companies/jamss/index.html": "512017ba0c41183a:4239",
+    "times/companies/beam-technologies/index.html": "f3f6a1f63cc54fb6:4045",
+    "times/companies/senno/index.html": "774dbbc840a4f22c:3997",
+    "times/companies/leo-japan/index.html": "db2f81a8c9896374:3969",
+    "times/companies/kddi/index.html": "1a012e36148f75b6:3941",
+    "times/companies/chiyoda/index.html": "37f15ba3367d1fd3:4234",
+    "times/companies/rocket-lab/index.html": "1ac5adb1adaf5b49:4275",
+    "times/companies/arianespace/index.html": "45faee0dc2377ddd:3991",
+    "times/companies/synspective/index.html": "2779e5f42b3b3104:3998",
+    "times/companies/space-cotan/index.html": "8da4d7aed5b40366:3996",
+    "times/companies/nec/index.html": "73cfb154c83a33d8:3932",
+    "times/companies/tenchijin/index.html": "2eba9cf0753a7a50:3943",
+    "times/companies/terra-drone/index.html": "7c9f800c0a03b57c:3970",
+    "times/companies/spacex/index.html": "454133ca605fb9be:3941",
+    "times/companies/thales-alenia-space/index.html": "ebf3fa6368ffc493:4062",
+    "times/companies/planet-labs/index.html": "a5f2229a882fc542:3972",
+    "times/companies/jaxa/index.html": "19488ed85d3d067c:6153",
+    "times/companies/nasa/index.html": "29b161691ddb9825:5809",
+    "times/companies/esa/index.html": "e5d6d2d60a9010b2:4510",
+    "times/companies/cabinet-secretariat/index.html": "1f0212d235f0669a:4192",
+    "times/companies/cabinet-office/index.html": "09f44099f7133f55:3955",
+    "times/companies/mof/index.html": "4e635591727c6a3d:3933",
+    "times/companies/tokyo/index.html": "579f9dac6fe0fbb4:3898",
+    "times/companies/okayama-u/index.html": "24580f329296a1e6:3955",
+    "times/companies/tokyo-u/index.html": "761b8ba90e25d675:3936",
+    "times/companies/kyoto-u/index.html": "e050a3de1f6ab4d2:3938",
+    "times/companies/fukushima-city/index.html": "3652ef7a5ed1da06:3953",
+    "times/companies/prime-minister-office/index.html": "dfa7a1fdac390d91:3914",
+    "times/companies/us-senate-commerce/index.html": "855b09a24b71aea6:4027",
+    "times/companies/tanaka-precious-metals/index.html": "a25d4777c383732f:3986",
+    "times/companies/nagoya-city-u/index.html": "4a3631df35452347:3968",
+    "times/companies/index.html": "d0bea60fa69e2a6b:6157"
+  },
+  "stats": {
+    "issues": 8,
+    "occurrences": 51,
+    "stories": 40,
+    "topics": {
+      "launch": 11,
+      "satellites": 15,
+      "business": 17,
+      "policy": 8,
+      "exploration": 11,
+      "technology": 13,
+      "talent": 1
+    },
+    "entities": {
+      "mitsubishi-electric": 1,
+      "starlab-space": 1,
+      "skyperfect-jsat": 1,
+      "pale-blue": 1,
+      "axelspace": 2,
+      "kickspace": 1,
+      "kioxia": 2,
+      "astroscale": 1,
+      "shimadzu": 1,
+      "furukawa-electric": 1,
+      "jamss": 2,
+      "beam-technologies": 1,
+      "senno": 1,
+      "leo-japan": 1,
+      "kddi": 1,
+      "chiyoda": 2,
+      "rocket-lab": 2,
+      "arianespace": 1,
+      "synspective": 1,
+      "space-cotan": 1,
+      "nec": 1,
+      "tenchijin": 1,
+      "terra-drone": 1,
+      "spacex": 1,
+      "thales-alenia-space": 1,
+      "planet-labs": 1,
+      "jaxa": 8,
+      "nasa": 7,
+      "esa": 3,
+      "cabinet-secretariat": 2,
+      "cabinet-office": 1,
+      "mof": 1,
+      "tokyo": 1,
+      "okayama-u": 1,
+      "tokyo-u": 1,
+      "kyoto-u": 1,
+      "fukushima-city": 1,
+      "prime-minister-office": 1,
+      "us-senate-commerce": 1,
+      "tanaka-precious-metals": 1,
+      "nagoya-city-u": 1
+    },
+    "generated": 91,
+    "indexable": 58
+  }
+}

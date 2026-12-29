@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "entities": [
+    {
+      "id": "mitsubishi-electric",
+      "name": "三菱電機",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "starlab-space",
+      "name": "Starlab Space",
+      "kind": "company",
+      "aliases": [
+        "Starlab"
+      ]
+    },
+    {
+      "id": "skyperfect-jsat",
+      "name": "スカパーJSAT",
+      "kind": "company",
+      "aliases": [
+        "SKY Perfect JSAT"
+      ]
+    },
+    {
+      "id": "pale-blue",
+      "name": "Pale Blue",
+      "kind": "company",
+      "aliases": [
+        "ペールブルー"
+      ]
+    },
+    {
+      "id": "axelspace",
+      "name": "アクセルスペース",
+      "kind": "company",
+      "aliases": [
+        "Axelspace"
+      ]
+    },
+    {
+      "id": "kickspace",
+      "name": "キックスペーステクノロジーズ",
+      "kind": "company",
+      "aliases": [
+        "キックスペース"
+      ]
+    },
+    {
+      "id": "kioxia",
+      "name": "キオクシア",
+      "kind": "company",
+      "aliases": [
+        "Kioxia"
+      ]
+    },
+    {
+      "id": "astroscale",
+      "name": "アストロスケール",
+      "kind": "company",
+      "aliases": [
+        "Astroscale"
+      ]
+    },
+    {
+      "id": "shimadzu",
+      "name": "島津製作所",
+      "kind": "company",
+      "aliases": [
+        "島津"
+      ]
+    },
+    {
+      "id": "furukawa-electric",
+      "name": "古河電気工業",
+      "kind": "company",
+      "aliases": [
+        "古河電工"
+      ]
+    },
+    {
+      "id": "jamss",
+      "name": "有人宇宙システム",
+      "kind": "company",
+      "aliases": [
+        "JAMSS"
+      ]
+    },
+    {
+      "id": "beam-technologies",
+      "name": "BEAM Technologies",
+      "kind": "company",
+      "aliases": [
+        "BEAM"
+      ]
+    },
+    {
+      "id": "senno",
+      "name": "センノ・セラピューティクス",
+      "kind": "company",
+      "aliases": [
+        "センノ"
+      ]
+    },
+    {
+      "id": "leo-japan",
+      "name": "日本低軌道社中",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "kddi",
+      "name": "KDDI",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "chiyoda",
+      "name": "千代田化工建設",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "rocket-lab",
+      "name": "Rocket Lab",
+      "kind": "company",
+      "aliases": [
+        "ロケット・ラボ",
+        "ロケットラボ"
+      ]
+    },
+    {
+      "id": "arianespace",
+      "name": "Arianespace",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "synspective",
+      "name": "Synspective",
+      "kind": "company",
+      "aliases": [
+        "シンスペクティブ"
+      ]
+    },
+    {
+      "id": "space-cotan",
+      "name": "SPACE COTAN",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "nec",
+      "name": "NEC",
+      "kind": "company",
+      "aliases": [
+        "日本電気"
+      ]
+    },
+    {
+      "id": "tenchijin",
+      "name": "天地人",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "terra-drone",
+      "name": "テラドローン",
+      "kind": "company",
+      "aliases": [
+        "Terra Drone"
+      ]
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "kind": "company",
+      "aliases": [
+        "スペースX"
+      ]
+    },
+    {
+      "id": "thales-alenia-space",
+      "name": "Thales Alenia Space",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "planet-labs",
+      "name": "Planet Labs",
+      "kind": "company",
+      "aliases": []
+    },
+    {
+      "id": "jaxa",
+      "name": "JAXA",
+      "kind": "organization",
+      "aliases": [
+        "宇宙航空研究開発機構"
+      ]
+    },
+    {
+      "id": "nasa",
+      "name": "NASA",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "esa",
+      "name": "ESA",
+      "kind": "organization",
+      "aliases": [
+        "欧州宇宙機関"
+      ]
+    },
+    {
+      "id": "cabinet-secretariat",
+      "name": "内閣官房",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "cabinet-office",
+      "name": "内閣府",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "mof",
+      "name": "財務省",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "tokyo",
+      "name": "東京都",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "okayama-u",
+      "name": "岡山大学",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "tokyo-u",
+      "name": "東京大学",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "kyoto-u",
+      "name": "京都大学",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "fukushima-city",
+      "name": "福島市",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "prime-minister-office",
+      "name": "首相官邸",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "us-senate-commerce",
+      "name": "米上院商務・科学・運輸委員会",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "tanaka-precious-metals",
+      "name": "田中貴金属工業",
+      "kind": "company",
+      "aliases": [
+        "田中貴金属"
+      ]
+    },
+    {
+      "id": "nagoya-city-u",
+      "name": "名古屋市立大学",
+      "kind": "organization",
+      "aliases": []
+    }
+  ],
+  "duplicates": {
+    "times/weekly-2026-12-25.html#story-1": "times/2026-12-24.html#story-1",
+    "times/weekly-2026-12-25.html#story-2": "times/2026-12-22.html#story-1",
+    "times/weekly-2026-12-25.html#story-4": "times/2026-12-21.html#story-1",
+    "times/weekly-2026-12-25.html#story-5": "times/2026-12-22.html#story-3",
+    "times/weekly-2026-12-25.html#story-6": "times/2026-12-21.html#story-2",
+    "times/weekly-2026-12-25.html#story-7": "times/2026-12-21.html#story-1",
+    "times/weekly-2026-12-25.html#story-8": "times/2026-12-25.html#story-2",
+    "times/weekly-2026-12-25.html#story-9": "times/2026-12-23.html#story-3",
+    "times/weekly-2026-12-25.html#story-12": "times/2026-12-24.html#story-4",
+    "times/weekly-2026-12-25.html#story-13": "times/2026-12-24.html#story-6",
+    "times/weekly-2026-12-25.html#story-14": "times/2026-12-22.html#story-4"
+  },
+  "storyEntities": {
+    "times/2026-12-21.html#story-1": [
+      "jaxa",
+      "kddi",
+      "jamss",
+      "beam-technologies",
+      "senno",
+      "leo-japan"
+    ],
+    "times/2026-12-22.html#story-1": [
+      "skyperfect-jsat",
+      "planet-labs"
+    ],
+    "times/2026-12-24.html#story-1": [
+      "mitsubishi-electric",
+      "starlab-space"
+    ],
+    "times/2026-12-25.html#story-2": [
+      "axelspace",
+      "kioxia"
+    ],
+    "times/weekly-2026-12-25.html#story-13": [
+      "arianespace"
+    ],
+    "times/2026-12-28.html#story-4": [
+      "jaxa"
+    ],
+    "times/2026-12-23.html#story-4": [
+      "jamss",
+      "chiyoda",
+      "tanaka-precious-metals",
+      "nagoya-city-u"
+    ]
+  }
+}

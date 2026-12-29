@@ -29,4 +29,11 @@ sitemap: false
       {% endunless %}
     {% endif %}
   {% endfor %}
+  {% for canonical in site.data.space_hr_seo.indexable %}
+    {% assign key = canonical | prepend: "|" | append: "|" %}
+    {% unless seen contains key %}
+      <url><loc>https://kenshirosatoh.jp{{ canonical | xml_escape }}</loc></url>
+      {% assign seen = seen | append: canonical | append: "|" %}
+    {% endunless %}
+  {% endfor %}
 </urlset>
