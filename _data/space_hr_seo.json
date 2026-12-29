@@ -816,6 +816,137 @@
         }
       ]
     },
+    "times/2026-12-30.html": {
+      "sha": "5510d5b85860d28f3c965649f7895c6821d1bd23",
+      "entries": [
+        {
+          "key": "times/2026-12-30.html#story-1",
+          "path": "times/2026-12-30.html",
+          "anchor": "story-1",
+          "date": "2026-12-30",
+          "edition": "daily",
+          "tag": "国内｜探査・推進",
+          "title": "はやぶさ2、次の小惑星へ向けた主軌道制御を完了",
+          "fact": [
+            "JAXAは12月29日、はやぶさ2が小惑星2015 BM510への主要な軌道制御を終えたと公表した。8月のエンジン系の故障後、別々のエンジンのイオン源と中和器を組み合わせる運用で推進を継続。従来の1998 KY26への到達計画を断念し、2028年4月16日のBM510接近通過を目指す。今後は精密軌道誘導を行う予定だ。"
+          ],
+          "insight": [
+            "長寿命の探査機では、故障後に別の機器構成を使い、到達目標を再設定できることも重要な運用能力となる。"
+          ],
+          "sources": [
+            {
+              "url": "https://nanohana01.isas.jaxa.jp/topics/20261215_IES/",
+              "name": "JAXA（12月29日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-30.html#story-2",
+          "path": "times/2026-12-30.html",
+          "anchor": "story-2",
+          "date": "2026-12-30",
+          "edition": "daily",
+          "tag": "国内｜衛星事業・資本政策",
+          "title": "アクセルスペースHD、新株予約権の12月分大量行使を開示",
+          "fact": [
+            "アクセルスペースホールディングスは12月28日、第12回新株予約権の12月1〜28日の行使状況を開示した。行使に伴う交付株式は211万株、行使個数は2万1,100個で発行総数の12.8％。未行使残は12万9,100個（1,291万株相当）となった。新たな発行の発表ではなく、既発行分の行使状況である。"
+          ],
+          "insight": [
+            "衛星事業では長期の開発投資を支える資本政策が重要となる。予約権の発行と実際の行使を分けて観測したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261228/20261228504581.pdf",
+              "name": "アクセルスペースHD（12月28日・適時開示PDF）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-30.html#story-3",
+          "path": "times/2026-12-30.html",
+          "anchor": "story-3",
+          "date": "2026-12-30",
+          "edition": "daily",
+          "tag": "国内｜宇宙輸送・資本市場",
+          "title": "再使用ロケット開発企業を対象としたファンド、募集計画が公表",
+          "fact": [
+            "イークラウドは12月28日、将来宇宙輸送システム（ISC）を対象とするファンドの募集を2027年1月4日から始める予定と公表した。ISCは第一段回収・再使用を想定した衛星打上げ用ロケットASCA 1を開発中。募集予定の発表であり、資金調達が成立したことを示すものではない。"
+          ],
+          "insight": [
+            "宇宙輸送の開発では、機体の検証段階と資金供給の進捗を別々に把握することが重要だ。"
+          ],
+          "sources": [
+            {
+              "url": "https://prtimes.com/main/html/rd/p/000000143.000054017.html",
+              "name": "イークラウド（12月28日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-30.html#story-4",
+          "path": "times/2026-12-30.html",
+          "anchor": "story-4",
+          "date": "2026-12-30",
+          "edition": "daily",
+          "tag": "国内｜宇宙観光・市場調査",
+          "title": "宇宙旅行の参加意向7.6％、安全確認への関心も高い",
+          "fact": [
+            "シンフォルテは12月28日、全国の20〜79歳1,000人を対象にした宇宙旅行意識調査を公表した。参加希望は将来を含め7.6％、関心層は39.9％だった。また、全く行きたくない以外を選んだ575人では、外部専門機関の安全確認がない旅行会社には申し込まないとの回答が76.7％を占めた。参加意向の質問には価格条件が示されていない。"
+          ],
+          "insight": [
+            "関心・参加意向は購入数と同じではない。市場形成を評価するうえでは、価格条件、安全評価、実際の購入行動を区別する必要がある。"
+          ],
+          "sources": [
+            {
+              "url": "https://prtimes.com/main/html/rd/p/000000002.000195591.html",
+              "name": "シンフォルテ（12月28日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-30.html#story-5",
+          "path": "times/2026-12-30.html",
+          "anchor": "story-5",
+          "date": "2026-12-30",
+          "edition": "daily",
+          "tag": "海外｜宇宙ステーション・軌道上運用",
+          "title": "ISSの外部冷却系統Bが復旧、停止した機器の再稼働へ",
+          "fact": [
+            "NASAは日本時間12月30日、ISSの外部冷却系統Bが正常運転に戻ったと公表した。6時間27分の船外活動で交換ポンプの配管接続を終え、地上チームが起動した。系統停止に伴い止めていた非必須システムと実験機器は、今後段階的に稼働させる予定だ。"
+          ],
+          "insight": [
+            "軌道上のサービス継続には、熱制御のような共通インフラの保守と予備機器、地上・軌道上の連携が欠かせない。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+              "name": "NASA（12月30日・日本時間）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-30.html#story-6",
+          "path": "times/2026-12-30.html",
+          "anchor": "story-6",
+          "date": "2026-12-30",
+          "edition": "daily",
+          "tag": "海外｜有人宇宙輸送",
+          "title": "Starliner-1、飛行評価に向け燃料充填を開始",
+          "fact": [
+            "NASAは日本時間12月30日、BoeingがStarliner-1の推進剤充填作業を始めたと公表した。打上げは米国東部時間2027年1月19日14時35分以降を目標とする。ISSに向かう工学評価飛行を通じて推進系の改修を検証し、認証に必要な技術データを取得する計画で、有人飛行の認証完了を示す発表ではない。"
+          ],
+          "insight": [
+            "商業有人輸送では、機体の改修と認証に向けた飛行検証が事業の信頼性を支える。次の飛行評価の結果を注視したい。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/",
+              "name": "NASA（12月30日・日本時間）"
+            }
+          ]
+        }
+      ]
+    },
     "times/weekly-2026-12-25.html": {
       "sha": "134a6f30ef6d9fad4abf4646d722cc6bb86a6ede",
       "entries": [
@@ -1208,9 +1339,45 @@
     "times/2026-12-29.html#story-2": "2026-12-29-story-2",
     "times/2026-12-29.html#story-3": "2026-12-29-story-3",
     "times/2026-12-29.html#story-4": "2026-12-29-story-4",
-    "times/2026-12-29.html#story-5": "2026-12-29-story-5"
+    "times/2026-12-29.html#story-5": "2026-12-29-story-5",
+    "times/2026-12-30.html#story-1": "2026-12-30-story-1",
+    "times/2026-12-30.html#story-2": "2026-12-30-story-2",
+    "times/2026-12-30.html#story-3": "2026-12-30-story-3",
+    "times/2026-12-30.html#story-4": "2026-12-30-story-4",
+    "times/2026-12-30.html#story-5": "2026-12-30-story-5",
+    "times/2026-12-30.html#story-6": "2026-12-30-story-6"
   },
   "storyVersions": {
+    "2026-12-30-story-6": {
+      "fingerprint": "ee6d17c229d8a76e:572",
+      "published": "2026-12-30",
+      "modified": "2026-12-30"
+    },
+    "2026-12-30-story-5": {
+      "fingerprint": "65599eb28e743252:559",
+      "published": "2026-12-30",
+      "modified": "2026-12-30"
+    },
+    "2026-12-30-story-4": {
+      "fingerprint": "661f4437bada615b:544",
+      "published": "2026-12-30",
+      "modified": "2026-12-30"
+    },
+    "2026-12-30-story-3": {
+      "fingerprint": "f010f403dfc76297:499",
+      "published": "2026-12-30",
+      "modified": "2026-12-30"
+    },
+    "2026-12-30-story-2": {
+      "fingerprint": "29726fcb8a028fdb:573",
+      "published": "2026-12-30",
+      "modified": "2026-12-30"
+    },
+    "2026-12-30-story-1": {
+      "fingerprint": "ee18ab52afd128e6:512",
+      "published": "2026-12-30",
+      "modified": "2026-12-30"
+    },
     "2026-12-29-story-5": {
       "fingerprint": "dff489fe49347fb6:602",
       "published": "2026-12-29",
@@ -1441,6 +1608,10 @@
       "fingerprint": "b9294d85e5860035:2678",
       "modified": "2026-12-29"
     },
+    "times/2026-12-30.html": {
+      "fingerprint": "e58b01b1678872fd:2649",
+      "modified": "2026-12-30"
+    },
     "times/weekly-2026-12-25.html": {
       "fingerprint": "6830bde760700107:9545",
       "modified": "2026-12-25"
@@ -1499,6 +1670,13 @@
     "/times/news/2026-12-29-story-3/",
     "/times/news/2026-12-29-story-4/",
     "/times/news/2026-12-29-story-5/",
+    "/times/news/2026-12-30-story-1/",
+    "/times/news/2026-12-30-story-2/",
+    "/times/news/2026-12-30-story-3/",
+    "/times/news/2026-12-30-story-4/",
+    "/times/news/2026-12-30-story-5/",
+    "/times/news/2026-12-30-story-6/",
+    "/times/news/page/2/",
     "/times/news/weekly-2026-12-25-story-10/",
     "/times/news/weekly-2026-12-25-story-11/",
     "/times/news/weekly-2026-12-25-story-15/",
@@ -1512,6 +1690,12 @@
     "/times/topics/technology/"
   ],
   "fileHashes": {
+    "times/news/2026-12-30-story-6/index.html": "69cc539924ac26b1:7798",
+    "times/news/2026-12-30-story-5/index.html": "65ca56170da16feb:7403",
+    "times/news/2026-12-30-story-4/index.html": "7cabd83bbf03a053:7249",
+    "times/news/2026-12-30-story-3/index.html": "1ac61b85be37ec2d:7568",
+    "times/news/2026-12-30-story-2/index.html": "635195f08ccc9188:7701",
+    "times/news/2026-12-30-story-1/index.html": "84227b8fca88171b:7450",
     "times/news/2026-12-29-story-5/index.html": "1d23501fabcb0ce7:7527",
     "times/news/2026-12-29-story-4/index.html": "858ec9934f203843:8208",
     "times/news/2026-12-29-story-3/index.html": "46d851f331fa4ecf:7313",
@@ -1552,20 +1736,21 @@
     "times/news/2026-12-21-story-3/index.html": "cd338410324876c8:7651",
     "times/news/2026-12-21-story-2/index.html": "3a8235902715ffbc:7742",
     "times/news/2026-12-21-story-1/index.html": "2e73103d303fd7f1:9476",
-    "times/news/index.html": "8e16944be6ad5c97:22695",
-    "times/topics/launch/index.html": "33e5ed9335498beb:9691",
-    "times/topics/satellites/index.html": "629fe909063c40b5:11499",
-    "times/topics/business/index.html": "a50041db688d117f:12449",
-    "times/topics/policy/index.html": "79bdedb1b5fe6edd:8288",
-    "times/topics/exploration/index.html": "a8a4d410d40f27a4:9762",
+    "times/news/index.html": "3fe56a4034245234:25125",
+    "times/news/page/2/index.html": "b0a75d62688d3dc2:5356",
+    "times/topics/launch/index.html": "a5ff34d2686e8efa:11079",
+    "times/topics/satellites/index.html": "396ee47b653b440b:11968",
+    "times/topics/business/index.html": "39e0c954bdb81c40:14316",
+    "times/topics/policy/index.html": "e75b39af2e2a445f:8756",
+    "times/topics/exploration/index.html": "9d70ba655fae191d:10679",
     "times/topics/technology/index.html": "60ce99b246ddfa3e:10679",
     "times/topics/talent/index.html": "f97c64bf096568bb:5175",
-    "times/topics/index.html": "be07dc39659dd8c1:4780",
+    "times/topics/index.html": "41faa405b2ea84bd:4780",
     "times/companies/mitsubishi-electric/index.html": "cab8b8d8ea83c5ec:5757",
     "times/companies/starlab-space/index.html": "1d2d4ef8cfe96ae0:5402",
     "times/companies/skyperfect-jsat/index.html": "a72129a6efae2a1a:5321",
     "times/companies/pale-blue/index.html": "5540b78681ea994e:5324",
-    "times/companies/axelspace/index.html": "e1f839cbfcfc7d83:6172",
+    "times/companies/axelspace/index.html": "ca85045acf1c191e:6640",
     "times/companies/kickspace/index.html": "cf7da739d6169c29:5396",
     "times/companies/kioxia/index.html": "defb65e3db01d9fb:5672",
     "times/companies/astroscale/index.html": "cd673ef97dc887f1:5322",
@@ -1587,8 +1772,8 @@
     "times/companies/spacex/index.html": "2918b1f3e55a3c77:5278",
     "times/companies/thales-alenia-space/index.html": "1eeb5aae509903b2:5477",
     "times/companies/planet-labs/index.html": "dcaa6e7826cc3450:5331",
-    "times/companies/jaxa/index.html": "de8ce787cbe60fb7:8406",
-    "times/companies/nasa/index.html": "3efd6a23067964ab:8403",
+    "times/companies/jaxa/index.html": "a69819b67157dfb2:8860",
+    "times/companies/nasa/index.html": "90fd33028221183e:9330",
     "times/companies/esa/index.html": "94b73ef7f17f0df3:6078",
     "times/companies/cabinet-secretariat/index.html": "21703a876e31fa83:5681",
     "times/companies/cabinet-office/index.html": "6f2377b552fea655:5292",
@@ -1609,18 +1794,22 @@
     "times/companies/mod-jp/index.html": "9e5d104759bfd063:5228",
     "times/companies/riken/index.html": "d48f405a741e4c9a:5259",
     "times/companies/hamamatsu-photonics/index.html": "96962b4aeafddc6e:5339",
-    "times/companies/index.html": "c50db83a19e0a47e:7527"
+    "times/companies/ecrowd/index.html": "b49695ae6f187bb6:5334",
+    "times/companies/innovative-space-carrier/index.html": "a11c144fc1a51d2b:5464",
+    "times/companies/symphorte/index.html": "20370edfc0bb5ba3:5341",
+    "times/companies/boeing/index.html": "0f9f9833e387993f:5405",
+    "times/companies/index.html": "c36e54804c41cbb0:7809"
   },
   "stats": {
-    "issues": 8,
-    "occurrences": 51,
-    "stories": 40,
+    "issues": 9,
+    "occurrences": 57,
+    "stories": 46,
     "topics": {
-      "launch": 11,
-      "satellites": 15,
-      "business": 17,
-      "policy": 8,
-      "exploration": 11,
+      "launch": 14,
+      "satellites": 16,
+      "business": 21,
+      "policy": 9,
+      "exploration": 13,
       "technology": 13,
       "talent": 1
     },
@@ -1629,7 +1818,7 @@
       "starlab-space": 1,
       "skyperfect-jsat": 1,
       "pale-blue": 1,
-      "axelspace": 3,
+      "axelspace": 4,
       "kickspace": 1,
       "kioxia": 2,
       "astroscale": 1,
@@ -1651,8 +1840,8 @@
       "spacex": 1,
       "thales-alenia-space": 1,
       "planet-labs": 1,
-      "jaxa": 8,
-      "nasa": 8,
+      "jaxa": 9,
+      "nasa": 10,
       "esa": 3,
       "cabinet-secretariat": 2,
       "cabinet-office": 1,
@@ -1672,9 +1861,13 @@
       "eta-space": 2,
       "mod-jp": 1,
       "riken": 1,
-      "hamamatsu-photonics": 1
+      "hamamatsu-photonics": 1,
+      "ecrowd": 1,
+      "innovative-space-carrier": 1,
+      "symphorte": 1,
+      "boeing": 1
     },
-    "generated": 98,
-    "indexable": 63
+    "generated": 109,
+    "indexable": 70
   }
 }

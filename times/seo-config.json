@@ -338,6 +338,39 @@
       "aliases": [
         "Hamamatsu Photonics"
       ]
+    },
+    {
+      "id": "ecrowd",
+      "name": "イークラウド株式会社",
+      "kind": "company",
+      "aliases": [
+        "イークラウド"
+      ]
+    },
+    {
+      "id": "innovative-space-carrier",
+      "name": "将来宇宙輸送システム株式会社",
+      "kind": "company",
+      "aliases": [
+        "将来宇宙輸送システム"
+      ]
+    },
+    {
+      "id": "symphorte",
+      "name": "株式会社シンフォルテ",
+      "kind": "company",
+      "aliases": [
+        "シンフォルテ"
+      ]
+    },
+    {
+      "id": "boeing",
+      "name": "The Boeing Company",
+      "kind": "company",
+      "aliases": [
+        "Boeing",
+        "ボーイング"
+      ]
     }
   ],
   "duplicates": {
@@ -416,6 +449,17 @@
       "tokyo-u",
       "riken",
       "hamamatsu-photonics"
+    ],
+    "times/2026-12-30.html#story-3": [
+      "ecrowd",
+      "innovative-space-carrier"
+    ],
+    "times/2026-12-30.html#story-4": [
+      "symphorte"
+    ],
+    "times/2026-12-30.html#story-6": [
+      "nasa",
+      "boeing"
     ]
   }
 }

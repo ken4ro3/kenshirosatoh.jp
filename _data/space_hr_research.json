@@ -3,14 +3,14 @@
   "methodVersion": "1.1",
   "scope": "SPACE HR Times公開号の掲載実績。初掲載月の一意記事を集計。市場全体の調査ではない。",
   "total": {
-    "issues": 8,
-    "stories": 40,
-    "occurrences": 51,
+    "issues": 9,
+    "stories": 46,
+    "occurrences": 57,
     "companies": [
       {
         "id": "axelspace",
         "name": "アクセルスペース",
-        "count": 3
+        "count": 4
       },
       {
         "id": "jamss",
@@ -108,6 +108,11 @@
         "count": 1
       },
       {
+        "id": "boeing",
+        "name": "The Boeing Company",
+        "count": 1
+      },
+      {
         "id": "arkedge-space",
         "name": "アークエッジ・スペース",
         "count": 1
@@ -115,6 +120,11 @@
       {
         "id": "astroscale",
         "name": "アストロスケール",
+        "count": 1
+      },
+      {
+        "id": "ecrowd",
+        "name": "イークラウド株式会社",
         "count": 1
       },
       {
@@ -138,8 +148,18 @@
         "count": 1
       },
       {
+        "id": "symphorte",
+        "name": "株式会社シンフォルテ",
+        "count": 1
+      },
+      {
         "id": "furukawa-electric",
         "name": "古河電気工業",
+        "count": 1
+      },
+      {
+        "id": "innovative-space-carrier",
+        "name": "将来宇宙輸送システム株式会社",
         "count": 1
       },
       {
@@ -172,27 +192,27 @@
       {
         "id": "launch",
         "name": "ロケット・宇宙輸送",
-        "count": 11
+        "count": 14
       },
       {
         "id": "satellites",
         "name": "人工衛星・地球観測",
-        "count": 15
+        "count": 16
       },
       {
         "id": "business",
         "name": "宇宙ビジネス・軌道上サービス",
-        "count": 17
+        "count": 21
       },
       {
         "id": "policy",
         "name": "宇宙政策・産業支援",
-        "count": 8
+        "count": 9
       },
       {
         "id": "exploration",
         "name": "月・惑星探査・宇宙科学",
-        "count": 11
+        "count": 13
       },
       {
         "id": "technology",
@@ -211,40 +231,40 @@
     {
       "month": "2026-12",
       "firstIssue": "2026-12-21",
-      "lastIssue": "2026-12-29",
+      "lastIssue": "2026-12-30",
       "status": "暫定集計",
-      "issueCount": 8,
-      "occurrences": 51,
-      "newStories": 40,
+      "issueCount": 9,
+      "occurrences": 57,
+      "newStories": 46,
       "region": {
-        "domestic": 26,
-        "overseas": 14
+        "domestic": 30,
+        "overseas": 16
       },
       "topics": [
         {
           "id": "launch",
           "name": "ロケット・宇宙輸送",
-          "count": 11
+          "count": 14
         },
         {
           "id": "satellites",
           "name": "人工衛星・地球観測",
-          "count": 15
+          "count": 16
         },
         {
           "id": "business",
           "name": "宇宙ビジネス・軌道上サービス",
-          "count": 17
+          "count": 21
         },
         {
           "id": "policy",
           "name": "宇宙政策・産業支援",
-          "count": 8
+          "count": 9
         },
         {
           "id": "exploration",
           "name": "月・惑星探査・宇宙科学",
-          "count": 11
+          "count": 13
         },
         {
           "id": "technology",
@@ -261,7 +281,7 @@
         {
           "id": "axelspace",
           "name": "アクセルスペース",
-          "count": 3
+          "count": 4
         },
         {
           "id": "jamss",
@@ -359,6 +379,11 @@
           "count": 1
         },
         {
+          "id": "boeing",
+          "name": "The Boeing Company",
+          "count": 1
+        },
+        {
           "id": "arkedge-space",
           "name": "アークエッジ・スペース",
           "count": 1
@@ -366,6 +391,11 @@
         {
           "id": "astroscale",
           "name": "アストロスケール",
+          "count": 1
+        },
+        {
+          "id": "ecrowd",
+          "name": "イークラウド株式会社",
           "count": 1
         },
         {
@@ -389,8 +419,18 @@
           "count": 1
         },
         {
+          "id": "symphorte",
+          "name": "株式会社シンフォルテ",
+          "count": 1
+        },
+        {
           "id": "furukawa-electric",
           "name": "古河電気工業",
+          "count": 1
+        },
+        {
+          "id": "innovative-space-carrier",
+          "name": "将来宇宙輸送システム株式会社",
           "count": 1
         },
         {
@@ -729,6 +769,42 @@
           "title": "Artemis III、SLSの部分構成を射点へ搬出",
           "date": "2026-12-29",
           "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-30-story-1/",
+          "title": "はやぶさ2、次の小惑星へ向けた主軌道制御を完了",
+          "date": "2026-12-30",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-30-story-2/",
+          "title": "アクセルスペースHD、新株予約権の12月分大量行使を開示",
+          "date": "2026-12-30",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-30-story-3/",
+          "title": "再使用ロケット開発企業を対象としたファンド、募集計画が公表",
+          "date": "2026-12-30",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-30-story-4/",
+          "title": "宇宙旅行の参加意向7.6％、安全確認への関心も高い",
+          "date": "2026-12-30",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-30-story-5/",
+          "title": "ISSの外部冷却系統Bが復旧、停止した機器の再稼働へ",
+          "date": "2026-12-30",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-30-story-6/",
+          "title": "Starliner-1、飛行評価に向け燃料充填を開始",
+          "date": "2026-12-30",
+          "region": "海外"
         }
       ],
       "revisedOn": "2026-12-30"
@@ -941,11 +1017,11 @@
   "revisedOn": "2026-12-30",
   "pageRevisions": {
     "/times/research/": {
-      "signature": "84521771:1279",
+      "signature": "72cca996:1279",
       "updated": "2026-12-30"
     },
     "/times/research/companies/": {
-      "signature": "ab7130b0:3665",
+      "signature": "2a28a15e:4054",
       "updated": "2026-12-30"
     },
     "/times/research/funding/": {
@@ -957,11 +1033,11 @@
       "updated": "2026-12-30"
     },
     "/times/research/monthly/": {
-      "signature": "13f08630:568",
+      "signature": "64efbc85:568",
       "updated": "2026-12-30"
     },
     "/times/research/monthly/2026-12/": {
-      "signature": "f59f511c:12103",
+      "signature": "8e79cd55:13217",
       "updated": "2026-12-30"
     }
   },
