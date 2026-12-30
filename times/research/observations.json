@@ -3,9 +3,9 @@
   "methodVersion": "1.1",
   "scope": "SPACE HR Times公開号の掲載実績。初掲載月の一意記事を集計。市場全体の調査ではない。",
   "total": {
-    "issues": 9,
-    "stories": 46,
-    "occurrences": 57,
+    "issues": 10,
+    "stories": 52,
+    "occurrences": 63,
     "companies": [
       {
         "id": "axelspace",
@@ -35,6 +35,11 @@
       {
         "id": "space-bd",
         "name": "Space BD",
+        "count": 2
+      },
+      {
+        "id": "spacex",
+        "name": "SpaceX",
         "count": 2
       },
       {
@@ -88,11 +93,6 @@
         "count": 1
       },
       {
-        "id": "spacex",
-        "name": "SpaceX",
-        "count": 1
-      },
-      {
         "id": "starlab-space",
         "name": "Starlab Space",
         "count": 1
@@ -138,6 +138,11 @@
         "count": 1
       },
       {
+        "id": "space-entry",
+        "name": "スペースエントリー株式会社",
+        "count": 1
+      },
+      {
         "id": "senno",
         "name": "センノ・セラピューティクス",
         "count": 1
@@ -145,6 +150,11 @@
       {
         "id": "terra-drone",
         "name": "テラドローン",
+        "count": 1
+      },
+      {
+        "id": "minato-rocket",
+        "name": "みなとロケット株式会社",
         "count": 1
       },
       {
@@ -192,12 +202,12 @@
       {
         "id": "launch",
         "name": "ロケット・宇宙輸送",
-        "count": 14
+        "count": 15
       },
       {
         "id": "satellites",
         "name": "人工衛星・地球観測",
-        "count": 16
+        "count": 18
       },
       {
         "id": "business",
@@ -212,17 +222,17 @@
       {
         "id": "exploration",
         "name": "月・惑星探査・宇宙科学",
-        "count": 13
+        "count": 15
       },
       {
         "id": "technology",
         "name": "航空宇宙技術・研究開発",
-        "count": 13
+        "count": 14
       },
       {
         "id": "talent",
         "name": "宇宙人材・組織",
-        "count": 1
+        "count": 2
       }
     ],
     "capital": 9
@@ -231,25 +241,25 @@
     {
       "month": "2026-12",
       "firstIssue": "2026-12-21",
-      "lastIssue": "2026-12-30",
+      "lastIssue": "2026-12-31",
       "status": "暫定集計",
-      "issueCount": 9,
-      "occurrences": 57,
-      "newStories": 46,
+      "issueCount": 10,
+      "occurrences": 63,
+      "newStories": 52,
       "region": {
-        "domestic": 30,
-        "overseas": 16
+        "domestic": 33,
+        "overseas": 19
       },
       "topics": [
         {
           "id": "launch",
           "name": "ロケット・宇宙輸送",
-          "count": 14
+          "count": 15
         },
         {
           "id": "satellites",
           "name": "人工衛星・地球観測",
-          "count": 16
+          "count": 18
         },
         {
           "id": "business",
@@ -264,17 +274,17 @@
         {
           "id": "exploration",
           "name": "月・惑星探査・宇宙科学",
-          "count": 13
+          "count": 15
         },
         {
           "id": "technology",
           "name": "航空宇宙技術・研究開発",
-          "count": 13
+          "count": 14
         },
         {
           "id": "talent",
           "name": "宇宙人材・組織",
-          "count": 1
+          "count": 2
         }
       ],
       "companies": [
@@ -306,6 +316,11 @@
         {
           "id": "space-bd",
           "name": "Space BD",
+          "count": 2
+        },
+        {
+          "id": "spacex",
+          "name": "SpaceX",
           "count": 2
         },
         {
@@ -359,11 +374,6 @@
           "count": 1
         },
         {
-          "id": "spacex",
-          "name": "SpaceX",
-          "count": 1
-        },
-        {
           "id": "starlab-space",
           "name": "Starlab Space",
           "count": 1
@@ -409,6 +419,11 @@
           "count": 1
         },
         {
+          "id": "space-entry",
+          "name": "スペースエントリー株式会社",
+          "count": 1
+        },
+        {
           "id": "senno",
           "name": "センノ・セラピューティクス",
           "count": 1
@@ -416,6 +431,11 @@
         {
           "id": "terra-drone",
           "name": "テラドローン",
+          "count": 1
+        },
+        {
+          "id": "minato-rocket",
+          "name": "みなとロケット株式会社",
           "count": 1
         },
         {
@@ -805,9 +825,45 @@
           "title": "Starliner-1、飛行評価に向け燃料充填を開始",
           "date": "2026-12-30",
           "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-31-story-1/",
+          "title": "飛行試験の結果、みなとロケットが通信途絶と機体の一部発見を報告",
+          "date": "2026-12-31",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-31-story-2/",
+          "title": "準天頂衛星7号機、2027年のサービス開始を予定",
+          "date": "2026-12-31",
+          "region": "国内"
+        },
+        {
+          "url": "/times/news/2026-12-31-story-3/",
+          "title": "韓国の宇宙産業売上、2025年に4兆479億ウォン",
+          "date": "2026-12-31",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-31-story-4/",
+          "title": "NASA、火星探査SkyFall向けの熱防護システム製造",
+          "date": "2026-12-31",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-31-story-5/",
+          "title": "SpaceX、月周辺通信網の計画をFCCへ申請",
+          "date": "2026-12-31",
+          "region": "海外"
+        },
+        {
+          "url": "/times/news/2026-12-31-story-6/",
+          "title": "スペースエントリー、HAL外装の展示など開発活動を報告",
+          "date": "2026-12-31",
+          "region": "国内"
         }
       ],
-      "revisedOn": "2026-12-30"
+      "revisedOn": "2026-12-31"
     }
   ],
   "capital": [
@@ -1014,15 +1070,15 @@
       "comparability": "2023年度は調査未実施。2024年度から調査内容が変更されたため、2022年度との増減を宇宙産業全体の雇用増減・同一企業比較として扱わない。"
     }
   ],
-  "revisedOn": "2026-12-30",
+  "revisedOn": "2026-12-31",
   "pageRevisions": {
     "/times/research/": {
-      "signature": "72cca996:1279",
-      "updated": "2026-12-30"
+      "signature": "cfb1628e:1280",
+      "updated": "2026-12-31"
     },
     "/times/research/companies/": {
-      "signature": "2a28a15e:4054",
-      "updated": "2026-12-30"
+      "signature": "f84808d5:4248",
+      "updated": "2026-12-31"
     },
     "/times/research/funding/": {
       "signature": "ded7822:4238",
@@ -1033,12 +1089,12 @@
       "updated": "2026-12-30"
     },
     "/times/research/monthly/": {
-      "signature": "64efbc85:568",
-      "updated": "2026-12-30"
+      "signature": "817f38bc:568",
+      "updated": "2026-12-31"
     },
     "/times/research/monthly/2026-12/": {
-      "signature": "8e79cd55:13217",
-      "updated": "2026-12-30"
+      "signature": "13e04cc5:14141",
+      "updated": "2026-12-31"
     }
   },
   "indexable": [

@@ -947,6 +947,137 @@
         }
       ]
     },
+    "times/2026-12-31.html": {
+      "sha": "f5b3a04a95da3d2843fe31fcd1ea694dffc4bf3f",
+      "entries": [
+        {
+          "key": "times/2026-12-31.html#story-1",
+          "path": "times/2026-12-31.html",
+          "anchor": "story-1",
+          "date": "2026-12-31",
+          "edition": "daily",
+          "tag": "国内｜宇宙輸送・飛行試験",
+          "title": "飛行試験の結果、みなとロケットが通信途絶と機体の一部発見を報告",
+          "fact": [
+            "みなとロケットは12月30日、神奈川大学との12月12日の飛行実験で離昇を確認した一方、その後の通信が途絶えたことを報告した。機体の一部は海岸近くの陸上で見つかった。目標高度30kmへの到達は確認できていない。"
+          ],
+          "insight": [
+            "試験で得た計測情報と機体の確認は、次の開発段階に向けた評価とリスク管理に不可欠だ。"
+          ],
+          "sources": [
+            {
+              "url": "https://minatorocket.com/026-12-13-space-transport-hybrid-rocket/",
+              "name": "みなとロケット（12月30日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-31.html#story-2",
+          "path": "times/2026-12-31.html",
+          "anchor": "story-2",
+          "date": "2026-12-31",
+          "edition": "daily",
+          "tag": "国内｜衛星測位・社会実装",
+          "title": "準天頂衛星7号機、2027年のサービス開始を予定",
+          "fact": [
+            "内閣府の準天頂衛星システムの12月28日付年間回顧では、7号機が8月22日に所定の位置に到達したことを紹介。サービス開始は衛星航法補強システム（SBAS）を除き2027年2月下旬、SBASは5月を予定する。2026年度の利用実証では4件が採択された。"
+          ],
+          "insight": [
+            "測位システムの価値を利用産業へ届けるためには、衛星運用に加えて利用実証と地上側のサービス構築が重要になる。"
+          ],
+          "sources": [
+            {
+              "url": "https://qzss.go.jp/info/archive/playback_261228.html",
+              "name": "内閣府・QZSS（12月28日）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-31.html#story-3",
+          "path": "times/2026-12-31.html",
+          "anchor": "story-3",
+          "date": "2026-12-31",
+          "edition": "daily",
+          "tag": "海外｜産業統計・雇用",
+          "title": "韓国の宇宙産業売上、2025年に4兆479億ウォン",
+          "fact": [
+            "韓国宇宙航空庁の2025年航空宇宙産業実態調査が12月28日に発表され、韓国政府は29日に英語でも紹介した。宇宙産業の売上は4兆479億ウォン（前年比14.7％増）、従事者は約8,700人（11.6％増）。新たな調査対象の加わった影響にも留意が必要だ。"
+          ],
+          "insight": [
+            "従事者数は新規採用数や求人数とは異なる。国・地域間の産業比較では、調査範囲と統計の定義を揃える必要がある。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.korea.net/NewsFocus/Sci-Tech/view?articleId=305434",
+              "name": "韓国政府 Korea.net（12月29日、KASA調査の紹介）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-31.html#story-4",
+          "path": "times/2026-12-31.html",
+          "anchor": "story-4",
+          "date": "2026-12-31",
+          "edition": "daily",
+          "tag": "海外｜惑星探査・熱防護",
+          "title": "NASA、火星探査SkyFall向けの熱防護システム製造",
+          "fact": [
+            "NASAは米国時間12月29日、火星探査SkyFallの外殻に用いる熱防護システムの製造を紹介した。直径2.65mの外殻で3機の回転翼飛行体を火星へ届ける計画で、Ames研究センターが製造・統合を担う。背面用材料MERINOでは約100万ドル、4週間の削減を見込む。"
+          ],
+          "insight": [
+            "着陸時の熱から機体を守る材料と製造プロセスは、ミッションの費用・日程・信頼性のいずれにも関わる。"
+          ],
+          "sources": [
+            {
+              "url": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+              "name": "NASA（12月29日米国日付）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-31.html#story-5",
+          "path": "times/2026-12-31.html",
+          "anchor": "story-5",
+          "date": "2026-12-31",
+          "edition": "daily",
+          "tag": "海外｜月面通信・衛星網",
+          "title": "SpaceX、月周辺通信網の計画をFCCへ申請",
+          "fact": [
+            "Reutersは米国時間12月29日、SpaceXが月周辺通信網Lunarlinkの計画を米連邦通信委員会（FCC）に申請したと報じた。最大605機の衛星を想定するという。申請は承認やサービス開始を意味しない。申請原文は直接確認できず、Reuters報道による。"
+          ],
+          "insight": [
+            "地球と月の間で通信サービスを提供するには、衛星の配置と運用、周波数調整、顧客需要の確保が論点となる。"
+          ],
+          "sources": [
+            {
+              "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/",
+              "name": "Reuters（12月29日米国日付・二次報道）"
+            }
+          ]
+        },
+        {
+          "key": "times/2026-12-31.html#story-6",
+          "path": "times/2026-12-31.html",
+          "anchor": "story-6",
+          "date": "2026-12-31",
+          "edition": "daily",
+          "tag": "国内｜宇宙関連製品・市場形成",
+          "title": "スペースエントリー、HAL外装の展示など開発活動を報告",
+          "fact": [
+            "スペースエントリーは12月29日に年間活動を報告した。同社によるとクラウドファンディングに962人が参加し、12月2〜4日のRoboNextではHALの外装を展示した。試作品の展示や支援参加は完成機の運用実績を示さない。"
+          ],
+          "insight": [
+            "技術開発と市場との接点づくりは、異なる進捗指標として評価する必要がある。"
+          ],
+          "sources": [
+            {
+              "url": "https://prtimes.com/main/html/rd/p/000000022.000157421.html",
+              "name": "スペースエントリー（12月29日、企業発表）"
+            }
+          ]
+        }
+      ]
+    },
     "times/weekly-2026-12-25.html": {
       "sha": "134a6f30ef6d9fad4abf4646d722cc6bb86a6ede",
       "entries": [
@@ -1345,9 +1476,45 @@
     "times/2026-12-30.html#story-3": "2026-12-30-story-3",
     "times/2026-12-30.html#story-4": "2026-12-30-story-4",
     "times/2026-12-30.html#story-5": "2026-12-30-story-5",
-    "times/2026-12-30.html#story-6": "2026-12-30-story-6"
+    "times/2026-12-30.html#story-6": "2026-12-30-story-6",
+    "times/2026-12-31.html#story-1": "2026-12-31-story-1",
+    "times/2026-12-31.html#story-2": "2026-12-31-story-2",
+    "times/2026-12-31.html#story-3": "2026-12-31-story-3",
+    "times/2026-12-31.html#story-4": "2026-12-31-story-4",
+    "times/2026-12-31.html#story-5": "2026-12-31-story-5",
+    "times/2026-12-31.html#story-6": "2026-12-31-story-6"
   },
   "storyVersions": {
+    "2026-12-31-story-6": {
+      "fingerprint": "55f022902f48c17c:477",
+      "published": "2026-12-31",
+      "modified": "2026-12-31"
+    },
+    "2026-12-31-story-5": {
+      "fingerprint": "8a95356784423607:554",
+      "published": "2026-12-31",
+      "modified": "2026-12-31"
+    },
+    "2026-12-31-story-4": {
+      "fingerprint": "5cdfcc0f5184c5b3:533",
+      "published": "2026-12-31",
+      "modified": "2026-12-31"
+    },
+    "2026-12-31-story-3": {
+      "fingerprint": "fdf0e2d0eade4cfc:517",
+      "published": "2026-12-31",
+      "modified": "2026-12-31"
+    },
+    "2026-12-31-story-2": {
+      "fingerprint": "ace37481121a77d5:491",
+      "published": "2026-12-31",
+      "modified": "2026-12-31"
+    },
+    "2026-12-31-story-1": {
+      "fingerprint": "3a6477a51d4b6d4d:478",
+      "published": "2026-12-31",
+      "modified": "2026-12-31"
+    },
     "2026-12-30-story-6": {
       "fingerprint": "ee6d17c229d8a76e:572",
       "published": "2026-12-30",
@@ -1612,6 +1779,10 @@
       "fingerprint": "e58b01b1678872fd:2649",
       "modified": "2026-12-30"
     },
+    "times/2026-12-31.html": {
+      "fingerprint": "6152b0998077c6f1:2424",
+      "modified": "2026-12-31"
+    },
     "times/weekly-2026-12-25.html": {
       "fingerprint": "6830bde760700107:9545",
       "modified": "2026-12-25"
@@ -1620,6 +1791,7 @@
   "indexable": [
     "/times/companies/",
     "/times/companies/axelspace/",
+    "/times/companies/cabinet-office/",
     "/times/companies/cabinet-secretariat/",
     "/times/companies/chiyoda/",
     "/times/companies/esa/",
@@ -1632,6 +1804,7 @@
     "/times/companies/nec/",
     "/times/companies/rocket-lab/",
     "/times/companies/space-bd/",
+    "/times/companies/spacex/",
     "/times/companies/tokyo-u/",
     "/times/news/",
     "/times/news/2026-12-21-story-1/",
@@ -1676,6 +1849,12 @@
     "/times/news/2026-12-30-story-4/",
     "/times/news/2026-12-30-story-5/",
     "/times/news/2026-12-30-story-6/",
+    "/times/news/2026-12-31-story-1/",
+    "/times/news/2026-12-31-story-2/",
+    "/times/news/2026-12-31-story-3/",
+    "/times/news/2026-12-31-story-4/",
+    "/times/news/2026-12-31-story-5/",
+    "/times/news/2026-12-31-story-6/",
     "/times/news/page/2/",
     "/times/news/weekly-2026-12-25-story-10/",
     "/times/news/weekly-2026-12-25-story-11/",
@@ -1687,9 +1866,16 @@
     "/times/topics/launch/",
     "/times/topics/policy/",
     "/times/topics/satellites/",
+    "/times/topics/talent/",
     "/times/topics/technology/"
   ],
   "fileHashes": {
+    "times/news/2026-12-31-story-6/index.html": "989fec1b2985e1cb:7077",
+    "times/news/2026-12-31-story-5/index.html": "c7ca0585a6a334a1:7499",
+    "times/news/2026-12-31-story-4/index.html": "d6565a01a1023545:7387",
+    "times/news/2026-12-31-story-3/index.html": "d1ba07f97ece9d29:7314",
+    "times/news/2026-12-31-story-2/index.html": "0f51131770e705fb:7265",
+    "times/news/2026-12-31-story-1/index.html": "183667c7b110a293:7446",
     "times/news/2026-12-30-story-6/index.html": "69cc539924ac26b1:7798",
     "times/news/2026-12-30-story-5/index.html": "65ca56170da16feb:7403",
     "times/news/2026-12-30-story-4/index.html": "7cabd83bbf03a053:7249",
@@ -1736,16 +1922,16 @@
     "times/news/2026-12-21-story-3/index.html": "cd338410324876c8:7651",
     "times/news/2026-12-21-story-2/index.html": "3a8235902715ffbc:7742",
     "times/news/2026-12-21-story-1/index.html": "2e73103d303fd7f1:9476",
-    "times/news/index.html": "3fe56a4034245234:25125",
-    "times/news/page/2/index.html": "b0a75d62688d3dc2:5356",
-    "times/topics/launch/index.html": "a5ff34d2686e8efa:11079",
-    "times/topics/satellites/index.html": "396ee47b653b440b:11968",
+    "times/news/index.html": "c8d696cddd09cdad:25167",
+    "times/news/page/2/index.html": "7a72b9bc9a07fd68:8065",
+    "times/topics/launch/index.html": "e199288c0c86145c:11534",
+    "times/topics/satellites/index.html": "09015533b9bb59bf:12887",
     "times/topics/business/index.html": "39e0c954bdb81c40:14316",
     "times/topics/policy/index.html": "e75b39af2e2a445f:8756",
-    "times/topics/exploration/index.html": "9d70ba655fae191d:10679",
-    "times/topics/technology/index.html": "60ce99b246ddfa3e:10679",
-    "times/topics/talent/index.html": "f97c64bf096568bb:5175",
-    "times/topics/index.html": "41faa405b2ea84bd:4780",
+    "times/topics/exploration/index.html": "6b442a87a6735b13:11605",
+    "times/topics/technology/index.html": "4fa0f22fce86c5b3:11134",
+    "times/topics/talent/index.html": "d26c12cf489b858f:5590",
+    "times/topics/index.html": "c5a1eccc47babf8c:4780",
     "times/companies/mitsubishi-electric/index.html": "cab8b8d8ea83c5ec:5757",
     "times/companies/starlab-space/index.html": "1d2d4ef8cfe96ae0:5402",
     "times/companies/skyperfect-jsat/index.html": "a72129a6efae2a1a:5321",
@@ -1769,14 +1955,14 @@
     "times/companies/nec/index.html": "15f7c3d504fcdf11:5653",
     "times/companies/tenchijin/index.html": "0656ca0823d4e668:5257",
     "times/companies/terra-drone/index.html": "c493b5c976519d71:5311",
-    "times/companies/spacex/index.html": "2918b1f3e55a3c77:5278",
+    "times/companies/spacex/index.html": "d2f694ec4c27d448:5690",
     "times/companies/thales-alenia-space/index.html": "1eeb5aae509903b2:5477",
     "times/companies/planet-labs/index.html": "dcaa6e7826cc3450:5331",
     "times/companies/jaxa/index.html": "a69819b67157dfb2:8860",
-    "times/companies/nasa/index.html": "90fd33028221183e:9330",
+    "times/companies/nasa/index.html": "669fe30472cd593c:9798",
     "times/companies/esa/index.html": "94b73ef7f17f0df3:6078",
     "times/companies/cabinet-secretariat/index.html": "21703a876e31fa83:5681",
-    "times/companies/cabinet-office/index.html": "6f2377b552fea655:5292",
+    "times/companies/cabinet-office/index.html": "9265a287df137e2b:5707",
     "times/companies/mof/index.html": "0302011eabed7cfe:5237",
     "times/companies/tokyo/index.html": "fa693e2630e0ddaa:5213",
     "times/companies/okayama-u/index.html": "c2f89f78190e39c4:5284",
@@ -1798,20 +1984,24 @@
     "times/companies/innovative-space-carrier/index.html": "a11c144fc1a51d2b:5464",
     "times/companies/symphorte/index.html": "20370edfc0bb5ba3:5341",
     "times/companies/boeing/index.html": "0f9f9833e387993f:5405",
-    "times/companies/index.html": "c36e54804c41cbb0:7809"
+    "times/companies/minato-rocket/index.html": "78b76d48b22129b8:5363",
+    "times/companies/kanagawa-u/index.html": "1f8e54984cd41dd8:5288",
+    "times/companies/kasa/index.html": "59a658dffa3c7ae3:5284",
+    "times/companies/space-entry/index.html": "df0791897a5ea02d:5372",
+    "times/companies/index.html": "b5877948be5f500c:8067"
   },
   "stats": {
-    "issues": 9,
-    "occurrences": 57,
-    "stories": 46,
+    "issues": 10,
+    "occurrences": 63,
+    "stories": 52,
     "topics": {
-      "launch": 14,
-      "satellites": 16,
+      "launch": 15,
+      "satellites": 18,
       "business": 21,
       "policy": 9,
-      "exploration": 13,
-      "technology": 13,
-      "talent": 1
+      "exploration": 15,
+      "technology": 14,
+      "talent": 2
     },
     "entities": {
       "mitsubishi-electric": 2,
@@ -1837,14 +2027,14 @@
       "nec": 2,
       "tenchijin": 1,
       "terra-drone": 1,
-      "spacex": 1,
+      "spacex": 2,
       "thales-alenia-space": 1,
       "planet-labs": 1,
       "jaxa": 9,
-      "nasa": 10,
+      "nasa": 11,
       "esa": 3,
       "cabinet-secretariat": 2,
-      "cabinet-office": 1,
+      "cabinet-office": 2,
       "mof": 1,
       "tokyo": 1,
       "okayama-u": 1,
@@ -1865,9 +2055,13 @@
       "ecrowd": 1,
       "innovative-space-carrier": 1,
       "symphorte": 1,
-      "boeing": 1
+      "boeing": 1,
+      "minato-rocket": 1,
+      "kanagawa-u": 1,
+      "kasa": 1,
+      "space-entry": 1
     },
-    "generated": 109,
-    "indexable": 70
+    "generated": 119,
+    "indexable": 79
   }
 }

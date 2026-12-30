@@ -371,6 +371,36 @@
         "Boeing",
         "ボーイング"
       ]
+    },
+    {
+      "id": "minato-rocket",
+      "name": "みなとロケット株式会社",
+      "kind": "company",
+      "aliases": [
+        "みなとロケット"
+      ]
+    },
+    {
+      "id": "kanagawa-u",
+      "name": "神奈川大学",
+      "kind": "organization",
+      "aliases": []
+    },
+    {
+      "id": "kasa",
+      "name": "韓国宇宙航空庁",
+      "kind": "organization",
+      "aliases": [
+        "KASA"
+      ]
+    },
+    {
+      "id": "space-entry",
+      "name": "スペースエントリー株式会社",
+      "kind": "company",
+      "aliases": [
+        "スペースエントリー"
+      ]
     }
   ],
   "duplicates": {
@@ -460,6 +490,16 @@
     "times/2026-12-30.html#story-6": [
       "nasa",
       "boeing"
+    ],
+    "times/2026-12-31.html#story-1": [
+      "minato-rocket",
+      "kanagawa-u"
+    ],
+    "times/2026-12-31.html#story-3": [
+      "kasa"
+    ],
+    "times/2026-12-31.html#story-6": [
+      "space-entry"
     ]
   }
 }
