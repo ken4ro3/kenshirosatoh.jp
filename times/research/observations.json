@@ -242,7 +242,7 @@
       "month": "2026-12",
       "firstIssue": "2026-12-21",
       "lastIssue": "2026-12-31",
-      "status": "暫定集計",
+      "status": "掲載期間終了後の集計",
       "issueCount": 10,
       "occurrences": 63,
       "newStories": 52,
@@ -863,7 +863,7 @@
           "region": "国内"
         }
       ],
-      "revisedOn": "2026-12-31"
+      "revisedOn": "2027-01-02"
     }
   ],
   "capital": [
@@ -1316,7 +1316,7 @@
       }
     }
   ],
-  "revisedOn": "2026-12-31",
+  "revisedOn": "2027-01-02",
   "pageRevisions": {
     "/times/research/": {
       "signature": "997ae7d6:1416",
@@ -1339,12 +1339,12 @@
       "updated": "2026-12-31"
     },
     "/times/research/monthly/": {
-      "signature": "817f38bc:568",
-      "updated": "2026-12-31"
+      "signature": "413cb4:574",
+      "updated": "2027-01-02"
     },
     "/times/research/monthly/2026-12/": {
-      "signature": "13e04cc5:14141",
-      "updated": "2026-12-31"
+      "signature": "5838c00d:14147",
+      "updated": "2027-01-02"
     }
   },
   "indexable": [
